@@ -76,7 +76,7 @@ metric:'Choose which historical income or spending series to display.'
 function helpFor(el){
  if(el.dataset.field)return fieldHelp[el.dataset.field];
  if(el.dataset.u){let [t,i,k]=el.dataset.u.split(':');if(t==='s')return fieldHelp[i];if(t==='b')return 'Enter the latest actual account balance in pounds. Saving creates or updates today’s savings snapshot.';if(t==='p')return fieldHelp['plan-paid'];if(t==='pc')return fieldHelp['plan-buffer'];if(t==='a')return ({value:+i===4?'Latest accrued annual NHS pension income, not a capital pot.':'Latest total account or pension valuation in pounds.',paid:'Total net contributions paid into this account, excluding investment growth and government bonuses.',bonus:'Total government bonus credited to the account. Enter zero if not applicable.',monthly:'Expected monthly contribution, including employer contributions where applicable.'})[k];}
- if(el.dataset.accountName!==undefined)return 'Descriptive account name. Use fictional names in the demo.';
+ if(el.dataset.accountName!==undefined)return 'Enter a descriptive account name that makes it easy to identify the account in your savings overview.';
  if(el.dataset.balance!==undefined)return 'Account balance in pounds on the selected snapshot date.';
  if(el.dataset.tx!==undefined)return 'Choose the transaction category. This changes the imported row, not the original synthetic charts.';
  if(el.dataset.toggle)return ({linear:'Show the fitted linear trend.',rolling:'Show the rolling three-month average.',annual:'Show the rolling twelve-month average.'})[el.dataset.toggle];
