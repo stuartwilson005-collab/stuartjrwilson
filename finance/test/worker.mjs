@@ -1,12 +1,11 @@
 import {FinanceWorkbookWriter, forwardWorkbookEdit} from "./workbook-writer.mjs";
 import {readTestWorkbook} from "./sheets-reader.js";
-import {mountSharedAmounts} from "./shared-editor.mjs";
+import {editorScript} from "./shared-editor.mjs";
 
 export {FinanceWorkbookWriter};
 
 function editorPage(table) {
-  const script = mountSharedAmounts.toString() + `; mountSharedAmounts(document.getElementById("records"), document.body.dataset.table);`;
-  return `<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Shared ${table}</title><style>body{font:15px system-ui;max-width:900px;margin:24px auto;padding:0 16px;color:#203349}form{display:flex;flex-wrap:wrap;align-items:center;gap:8px;padding:8px 0;border-bottom:1px solid #dde4ea}input,button{font:inherit;padding:6px}input{width:8em}nav{display:flex;gap:12px}</style><body data-table="${table}"><nav><a href="/">Dashboard</a><a href="/shared/income">Income</a><a href="/shared/commitments">Commitments</a></nav><h1>Shared ${table.toLowerCase()}</h1><main id="records"></main><script>${script}</script></body></html>`;
+  return `<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Shared ${table}</title><style>body{font:15px system-ui;max-width:900px;margin:24px auto;padding:0 16px;color:#203349}form{display:flex;flex-wrap:wrap;align-items:center;gap:8px;padding:8px 0;border-bottom:1px solid #dde4ea}input,button{font:inherit;padding:6px}input{width:8em}nav{display:flex;gap:12px}</style><body data-table="${table}"><nav><a href="/">Dashboard</a><a href="/shared/income">Income</a><a href="/shared/commitments">Commitments</a></nav><h1>Shared ${table.toLowerCase()}</h1><main id="records"></main><script>${editorScript}</script></body></html>`;
 }
 
 const HOST = "finance-test.stuartjrwilson.com";
