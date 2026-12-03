@@ -22,8 +22,9 @@ async function sheetsToken(secret) {
   const signature = await crypto.subtle.sign(algorithm, key, new TextEncoder().encode(message));
   const response = await fetch(GOOGLE_TOKEN_URL, {
     method:"POST",
-    redirect:"error",
-    body:new URLSearchParams({grant_type:"urn:ietf:params:oauth:grant-type:jwt-bearer",assertion:message+"."+base64Url(signature)})
+    redirect:"manual",
+    headers:{"Content-Type":"application/x-www-form-urlencoded"},
+    body:new URLSearchParams({grant_type:"urn:ietf:params:oauth:grant-type:jwt-bearer",assertion:message+"."+base64Url(signature)}).toString()
   });
   if (!response.ok) throw new Error("Google token request failed");
   const {access_token: accessToken,expires_in: expiresIn} = await response.json();
@@ -39,8 +40,8 @@ async function readTestWorkbook(env) {
   url.searchParams.append("ranges", "Commitments!B6:G");
   url.searchParams.append("ranges", "Transactions!B6:G");
   url.searchParams.set("valueRenderOption", "UNFORMATTED_VALUE");
-  const response = await fetch(url, {
-    redirect:"error",
+  const response = await fetch(url.toString(), {
+    redirect:"manual",
     headers:{Authorization:"Bearer "+await sheetsToken(env.GOOGLE_SHEETS_SERVICE_ACCOUNT)}
   });
   if (!response.ok) throw new Error("Google Sheets read failed");
