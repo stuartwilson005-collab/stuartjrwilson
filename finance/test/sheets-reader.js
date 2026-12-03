@@ -7,9 +7,10 @@ function base64Url(input) {
   return btoa(String.fromCharCode(...bytes)).replace(/\+/g, "-").replace(/\//g, "_").replace(/=+$/, "");
 }
 
-let cachedSheetsToken;
-async function sheetsToken(secret) {
-  if (cachedSheetsToken?.expiresAt > Date.now()) return cachedSheetsToken.accessToken;
+const cachedSheetsTokens = new Map();
+export async function sheetsToken(secret, scope = GOOGLE_SCOPE) {
+  const cached = cachedSheetsTokens.get(scope);
+  if (cached?.secret === secret && cached.expiresAt > Date.now()) return cached.accessToken;
   const {client_email: email, private_key: pem} = JSON.parse(secret);
   const pkcs8 = Uint8Array.from(atob(pem.replace(/-----[^-]+-----|\s+/g, "")), c => c.charCodeAt(0));
   const algorithm = {name:"RSASSA-PKCS1-v1_5", hash:"SHA-256"};
@@ -17,7 +18,7 @@ async function sheetsToken(secret) {
   const now = Math.floor(Date.now() / 1000);
   const message = [
     base64Url(JSON.stringify({alg:"RS256",typ:"JWT"})),
-    base64Url(JSON.stringify({iss:email,scope:GOOGLE_SCOPE,aud:GOOGLE_TOKEN_URL,iat:now,exp:now+3600}))
+    base64Url(JSON.stringify({iss:email,scope,aud:GOOGLE_TOKEN_URL,iat:now,exp:now+3600}))
   ].join(".");
   const signature = await crypto.subtle.sign(algorithm, key, new TextEncoder().encode(message));
   const response = await fetch(GOOGLE_TOKEN_URL, {
@@ -29,7 +30,7 @@ async function sheetsToken(secret) {
   if (!response.ok) throw new Error("Google token request failed");
   const {access_token: accessToken,expires_in: expiresIn} = await response.json();
   if (typeof accessToken !== "string" || !Number.isFinite(expiresIn)) throw new Error("Invalid Google response");
-  cachedSheetsToken = {accessToken,expiresAt:Date.now()+Math.max(0,expiresIn-60)*1000};
+  cachedSheetsTokens.set(scope,{secret,accessToken,expiresAt:Date.now()+Math.max(0,expiresIn-60)*1000});
   return accessToken;
 }
 
