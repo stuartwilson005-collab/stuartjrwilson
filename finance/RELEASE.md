@@ -3,10 +3,12 @@
 | Environment | Source | Data |
 | --- | --- | --- |
 | Public demo | GitHub Pages from main | Fictional fixtures |
-| Private test (planned) | Separate Cloudflare Worker and separate Access application, with the dashboard pinned to a reviewed commit from finance-testing | Synthetic data in an isolated test workbook |
+| Private test | household-finance-test Worker at finance-test.stuartjrwilson.com, with a separate Access application and a pinned dashboard from finance-testing | Demo fixtures and browser storage until an isolated test workbook is connected |
 | Private production | household-finance Worker at finance.stuartjrwilson.com with the dashboard pinned to a full Git commit SHA | Private production workbook once storage and migration are ready |
 
 The production baseline is GitHub commit `939c5e50f5ce614b320e03348fc1976fe7afdce4` and Cloudflare Worker version `92a7ff51`. The browser storage used by this baseline is still demonstration storage.
+
+The test baseline is GitHub commit `974ea2326f26f28c8bbb4a0ab670048351dfcc27` and Cloudflare Worker version `0594994e`. Signed-out Access redirect and signed-in navigation were verified. Direct and preview Worker URLs are disabled.
 
 ## Promote a release
 
