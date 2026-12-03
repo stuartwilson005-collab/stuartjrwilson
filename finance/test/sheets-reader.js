@@ -1,4 +1,4 @@
-// Set TEST_WORKBOOK_ID in the test Worker. Store the service account JSON in the encrypted Worker secret.
+// Set TEST_WORKBOOK_ID as a test Worker variable. Store the service account JSON in the encrypted Worker secret.
 const GOOGLE_TOKEN_URL = "https://oauth2.googleapis.com/token";
 const GOOGLE_SCOPE = "https://www.googleapis.com/auth/spreadsheets.readonly";
 
@@ -34,8 +34,8 @@ export async function sheetsToken(secret, scope = GOOGLE_SCOPE) {
   return accessToken;
 }
 
-async function readTestWorkbook(env) {
-  const id = TEST_WORKBOOK_ID;
+export async function readTestWorkbook(env) {
+  const id = env.TEST_WORKBOOK_ID;
   const url = new URL("https://sheets.googleapis.com/v4/spreadsheets/"+encodeURIComponent(id)+"/values:batchGet");
   url.searchParams.append("ranges", "Income!B6:G");
   url.searchParams.append("ranges", "Commitments!B6:G");
