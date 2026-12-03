@@ -4,9 +4,9 @@ import {mountSharedAmounts} from "./shared-editor.mjs";
 
 export {FinanceWorkbookWriter};
 
-function editorPage() {
+function editorPage(table) {
   const script = mountSharedAmounts.toString() + `; mountSharedAmounts(document.getElementById("records"), document.body.dataset.table);`;
-  return table => `<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Shared ${table}</title><style>body{font:15px system-ui;max-width:900px;margin:24px auto;padding:0 16px;color:#203349}form{display:flex;flex-wrap:wrap;align-items:center;gap:8px;padding:8px 0;border-bottom:1px solid #dde4ea}input,button{font:inherit;padding:6px}input{width:8em}nav{display:flex;gap:12px}</style><body data-table="${table}"><nav><a href="/">Dashboard</a><a href="/shared/income">Income</a><a href="/shared/commitments">Commitments</a></nav><h1>Shared ${table.toLowerCase()}</h1><main id="records"></main><script>${script}</script></body></html>`;
+  return `<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Shared ${table}</title><style>body{font:15px system-ui;max-width:900px;margin:24px auto;padding:0 16px;color:#203349}form{display:flex;flex-wrap:wrap;align-items:center;gap:8px;padding:8px 0;border-bottom:1px solid #dde4ea}input,button{font:inherit;padding:6px}input{width:8em}nav{display:flex;gap:12px}</style><body data-table="${table}"><nav><a href="/">Dashboard</a><a href="/shared/income">Income</a><a href="/shared/commitments">Commitments</a></nav><h1>Shared ${table.toLowerCase()}</h1><main id="records"></main><script>${script}</script></body></html>`;
 }
 
 const HOST = "finance-test.stuartjrwilson.com";
@@ -159,7 +159,7 @@ export default {
     if (url.pathname === "/shared/income" || url.pathname === "/shared/commitments") {
       const table = url.pathname.endsWith("/income") ? "Income" : "Commitments";
       const headers = {...HEADERS, "Content-Security-Policy":HEADERS["Content-Security-Policy"].replace("connect-src 'none'","connect-src 'self'").replace("form-action 'none'","form-action 'self'")};
-      return new Response(request.method === "HEAD" ? null : editorPage()(table), {headers});
+      return new Response(request.method === "HEAD" ? null : editorPage(table), {headers});
     }
 
     if (url.pathname !== "/") {
