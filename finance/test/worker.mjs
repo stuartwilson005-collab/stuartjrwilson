@@ -9,7 +9,7 @@ function editorPage(table) {
 }
 
 const HOST = "finance-test.stuartjrwilson.com";
-const DASHBOARD = "https://raw.githubusercontent.com/stuartwilson005-collab/stuartjrwilson/974ea2326f26f28c8bbb4a0ab670048351dfcc27/finance/index.html";
+const DASHBOARD = "https://raw.githubusercontent.com/stuartwilson005-collab/stuartjrwilson/0dbc162a0e76eedcdf4adcc5e85c6168618069cd/finance/index.html";
 
 function decodeBase64Url(value) {
   const base64 = value.replace(/-/g, "+").replace(/_/g, "/");
@@ -181,7 +181,25 @@ export default {
         throw new Error(`GitHub returned HTTP ${demo.status}`);
       }
 
-      const html = (await demo.text()).replace("<main>", '<main><p><a href="/shared/income">Shared income</a> · <a href="/shared/commitments">Shared commitments</a></p>');
+      const {commitments} = await readTestWorkbook(env);
+      const ids = new Set(commitments.map(row => row[0]));
+      if (ids.size !== commitments.length ||
+          commitments.some(row => row.length !== 6 || typeof row[0] !== "string" ||
+            typeof row[1] !== "string" || typeof row[2] !== "string" ||
+            !Number.isSafeInteger(row[3]) || row[3] < 0 ||
+            !["Monthly", "Termly", "Annual"].includes(row[4])) ||
+          commitments.filter(row => row[1] === "Mortgage" && row[4] === "Monthly").length !== 1 ||
+          commitments.filter(row => row[1] === "Mortgage").length !== 1) {
+        throw new Error("Invalid shared commitments");
+      }
+      const data = JSON.stringify(commitments).replaceAll("<", "\\u003c");
+      const source = await demo.text();
+      if (!source.includes("</main><script>")) {
+        throw new Error("Unexpected dashboard structure");
+      }
+      const html = source.replace("</main><script>", () =>
+        '</main><script id="shared-commitments" type="application/json">' + data + '</script><script>'
+      ).replace("<main>", '<main><p><a href="/shared/income">Shared income</a> · <a href="/shared/commitments">Shared commitments</a></p>');
 
       if (!html.toLowerCase().includes("<!doctype html>")) {
         throw new Error("Unexpected dashboard content");
