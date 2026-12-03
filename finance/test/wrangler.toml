@@ -1,0 +1,15 @@
+name = "household-finance-test"
+main = "worker.mjs"
+compatibility_date = "2026-12-03"
+workers_dev = false
+preview_urls = false
+keep_vars = true
+routes = [{ pattern = "finance-test.stuartjrwilson.com", custom_domain = true }]
+
+[[durable_objects.bindings]]
+name = "FINANCE_WRITER"
+class_name = "FinanceWorkbookWriter"
+
+[[migrations]]
+tag = "finance-writer-v1"
+new_sqlite_classes = ["FinanceWorkbookWriter"]
