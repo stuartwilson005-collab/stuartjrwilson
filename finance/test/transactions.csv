@@ -1,0 +1,1087 @@
+date,account,description,amount,category
+2025-01-01,Test current account,Oakleaf Market,-68.00,Groceries
+2025-01-01,Test credit card,Juniper Café,-18.97,Eating out
+2025-01-02,Test credit card,Fable Books,-22.94,Other
+2025-01-03,Test credit card,Lime Pantry,-28.91,Groceries
+2025-01-03,Test current account,Copper Cinema,-37.78,Entertainment
+2025-01-04,Test credit card,Harbour Kitchen,-63.85,Eating out
+2025-01-05,Test credit card,Northbank Fuel,-62.82,Fuel
+2025-01-05,Test credit card,Alder Hardware,-44.79,Home and garden
+2025-01-06,Test current account,Oakleaf Market,-83.76,Groceries
+2025-01-07,Test credit card,Juniper Café,-34.73,Eating out
+2025-01-07,Test credit card,Fable Books,-38.70,Other
+2025-01-08,Test credit card,Lime Pantry,-44.67,Groceries
+2025-01-09,Test current account,Copper Cinema,-53.54,Entertainment
+2025-01-09,Test credit card,Harbour Kitchen,-55.61,Eating out
+2025-01-10,Test credit card,Northbank Fuel,-54.58,Fuel
+2025-01-11,Test credit card,Alder Hardware,-36.55,Home and garden
+2025-01-11,Test current account,Oakleaf Market,-75.52,Groceries
+2025-01-12,Test credit card,Juniper Café,-26.49,Eating out
+2025-01-13,Test credit card,Fable Books,-30.46,Other
+2025-01-13,Test credit card,Lime Pantry,-36.43,Groceries
+2025-01-14,Test current account,Copper Cinema,-45.30,Entertainment
+2025-01-15,Test credit card,Harbour Kitchen,-71.37,Eating out
+2025-01-15,Test credit card,Northbank Fuel,-70.34,Fuel
+2025-01-15,Test current account,Regular drawings,3020.00,Partnership
+2025-01-16,Test credit card,Alder Hardware,-52.31,Home and garden
+2025-01-17,Test current account,Oakleaf Market,-91.28,Groceries
+2025-01-17,Test credit card,Juniper Café,-18.25,Eating out
+2025-01-18,Test credit card,Fable Books,-22.22,Other
+2025-01-19,Test credit card,Lime Pantry,-28.19,Groceries
+2025-01-19,Test current account,Copper Cinema,-37.06,Entertainment
+2025-01-20,Test credit card,Harbour Kitchen,-63.13,Eating out
+2025-01-21,Test credit card,Northbank Fuel,-62.10,Fuel
+2025-01-21,Test credit card,Alder Hardware,-44.07,Home and garden
+2025-01-22,Test current account,Oakleaf Market,-83.04,Groceries
+2025-01-23,Test credit card,Juniper Café,-34.01,Eating out
+2025-01-23,Test credit card,Fable Books,-37.98,Other
+2025-01-24,Test credit card,Lime Pantry,-43.95,Groceries
+2025-01-25,Test current account,Copper Cinema,-52.82,Entertainment
+2025-01-25,Test credit card,Harbour Kitchen,-54.89,Eating out
+2025-01-25,Test current account,Salary,4325.00,Employment
+2025-01-26,Test credit card,Northbank Fuel,-53.86,Fuel
+2025-01-27,Test credit card,Alder Hardware,-35.83,Home and garden
+2025-01-28,Test credit card,Alder Hardware,17.90,Home and garden
+2025-01-28,Test current account,Test card repayment,-640.00,Transfer
+2025-01-28,Test credit card,Test card repayment,640.00,Transfer
+2025-02-01,Test current account,Lime Pantry,-25.71,Groceries
+2025-02-01,Test credit card,Copper Cinema,-34.58,Entertainment
+2025-02-02,Test credit card,Harbour Kitchen,-60.65,Eating out
+2025-02-03,Test credit card,Northbank Fuel,-59.62,Fuel
+2025-02-03,Test current account,Alder Hardware,-41.59,Home and garden
+2025-02-04,Test credit card,Oakleaf Market,-80.56,Groceries
+2025-02-05,Test credit card,Juniper Café,-31.53,Eating out
+2025-02-05,Test credit card,Fable Books,-35.50,Other
+2025-02-06,Test current account,Lime Pantry,-41.47,Groceries
+2025-02-07,Test credit card,Copper Cinema,-50.34,Entertainment
+2025-02-07,Test credit card,Harbour Kitchen,-76.41,Eating out
+2025-02-08,Test credit card,Northbank Fuel,-51.38,Fuel
+2025-02-09,Test current account,Alder Hardware,-33.35,Home and garden
+2025-02-09,Test credit card,Oakleaf Market,-72.32,Groceries
+2025-02-10,Test credit card,Juniper Café,-23.29,Eating out
+2025-02-11,Test credit card,Fable Books,-27.26,Other
+2025-02-11,Test current account,Lime Pantry,-33.23,Groceries
+2025-02-12,Test credit card,Copper Cinema,-42.10,Entertainment
+2025-02-13,Test credit card,Harbour Kitchen,-68.17,Eating out
+2025-02-13,Test credit card,Northbank Fuel,-67.14,Fuel
+2025-02-14,Test current account,Alder Hardware,-49.11,Home and garden
+2025-02-15,Test credit card,Oakleaf Market,-88.08,Groceries
+2025-02-15,Test credit card,Juniper Café,-39.05,Eating out
+2025-02-15,Test current account,Regular drawings,3093.19,Partnership
+2025-02-16,Test credit card,Fable Books,-19.02,Other
+2025-02-17,Test current account,Lime Pantry,-24.99,Groceries
+2025-02-17,Test credit card,Copper Cinema,-33.86,Entertainment
+2025-02-18,Test credit card,Harbour Kitchen,-59.93,Eating out
+2025-02-19,Test credit card,Northbank Fuel,-58.90,Fuel
+2025-02-19,Test current account,Alder Hardware,-40.87,Home and garden
+2025-02-20,Test credit card,Oakleaf Market,-79.84,Groceries
+2025-02-21,Test credit card,Juniper Café,-30.81,Eating out
+2025-02-21,Test credit card,Fable Books,-34.78,Other
+2025-02-22,Test current account,Lime Pantry,-40.75,Groceries
+2025-02-23,Test credit card,Copper Cinema,-49.62,Entertainment
+2025-02-23,Test credit card,Harbour Kitchen,-75.69,Eating out
+2025-02-24,Test credit card,Northbank Fuel,-74.66,Fuel
+2025-02-25,Test current account,Alder Hardware,-32.63,Home and garden
+2025-02-25,Test credit card,Oakleaf Market,-71.60,Groceries
+2025-02-25,Test current account,Salary,4325.00,Employment
+2025-02-26,Test credit card,Juniper Café,-22.57,Eating out
+2025-02-27,Test credit card,Fable Books,-26.54,Other
+2025-02-28,Test credit card,Alder Hardware,19.83,Home and garden
+2025-02-28,Test current account,Test card repayment,-645.79,Transfer
+2025-02-28,Test credit card,Test card repayment,645.79,Transfer
+2025-03-01,Test current account,Northbank Fuel,-56.42,Fuel
+2025-03-01,Test credit card,Alder Hardware,-38.39,Home and garden
+2025-03-02,Test credit card,Oakleaf Market,-77.36,Groceries
+2025-03-03,Test credit card,Juniper Café,-28.33,Eating out
+2025-03-03,Test current account,Fable Books,-32.30,Other
+2025-03-04,Test credit card,Lime Pantry,-38.27,Groceries
+2025-03-05,Test credit card,Copper Cinema,-47.14,Entertainment
+2025-03-05,Test credit card,Harbour Kitchen,-73.21,Eating out
+2025-03-06,Test current account,Northbank Fuel,-72.18,Fuel
+2025-03-07,Test credit card,Alder Hardware,-54.15,Home and garden
+2025-03-07,Test credit card,Oakleaf Market,-69.12,Groceries
+2025-03-08,Test credit card,Juniper Café,-20.09,Eating out
+2025-03-09,Test current account,Fable Books,-24.06,Other
+2025-03-09,Test credit card,Lime Pantry,-30.03,Groceries
+2025-03-10,Test credit card,Copper Cinema,-38.90,Entertainment
+2025-03-11,Test credit card,Harbour Kitchen,-64.97,Eating out
+2025-03-11,Test current account,Northbank Fuel,-63.94,Fuel
+2025-03-12,Test credit card,Alder Hardware,-45.91,Home and garden
+2025-03-13,Test credit card,Oakleaf Market,-84.88,Groceries
+2025-03-13,Test credit card,Juniper Café,-35.85,Eating out
+2025-03-14,Test current account,Fable Books,-39.82,Other
+2025-03-15,Test credit card,Lime Pantry,-45.79,Groceries
+2025-03-15,Test credit card,Copper Cinema,-30.66,Entertainment
+2025-03-15,Test current account,Regular drawings,3166.38,Partnership
+2025-03-16,Test credit card,Harbour Kitchen,-56.73,Eating out
+2025-03-17,Test current account,Northbank Fuel,-55.70,Fuel
+2025-03-17,Test credit card,Alder Hardware,-37.67,Home and garden
+2025-03-18,Test credit card,Oakleaf Market,-76.64,Groceries
+2025-03-19,Test credit card,Juniper Café,-27.61,Eating out
+2025-03-19,Test current account,Fable Books,-31.58,Other
+2025-03-20,Test credit card,Lime Pantry,-37.55,Groceries
+2025-03-20,Test current account,Equalisation,1023.00,Partnership
+2025-03-21,Test credit card,Copper Cinema,-46.42,Entertainment
+2025-03-21,Test credit card,Harbour Kitchen,-72.49,Eating out
+2025-03-22,Test current account,Northbank Fuel,-71.46,Fuel
+2025-03-23,Test credit card,Alder Hardware,-53.43,Home and garden
+2025-03-23,Test credit card,Oakleaf Market,-68.40,Groceries
+2025-03-24,Test credit card,Juniper Café,-19.37,Eating out
+2025-03-25,Test current account,Fable Books,-23.34,Other
+2025-03-25,Test credit card,Lime Pantry,-29.31,Groceries
+2025-03-25,Test current account,Salary,4325.00,Employment
+2025-03-26,Test credit card,Copper Cinema,-38.18,Entertainment
+2025-03-27,Test credit card,Harbour Kitchen,-64.25,Eating out
+2025-03-28,Test credit card,Alder Hardware,21.76,Home and garden
+2025-03-28,Test current account,Test card repayment,-651.58,Transfer
+2025-03-28,Test credit card,Test card repayment,651.58,Transfer
+2025-04-01,Test current account,Juniper Café,-25.13,Eating out
+2025-04-01,Test credit card,Fable Books,-29.10,Other
+2025-04-02,Test credit card,Lime Pantry,-35.07,Groceries
+2025-04-03,Test credit card,Copper Cinema,-43.94,Entertainment
+2025-04-03,Test current account,Harbour Kitchen,-70.01,Eating out
+2025-04-04,Test credit card,Northbank Fuel,-68.98,Fuel
+2025-04-05,Test credit card,Alder Hardware,-50.95,Home and garden
+2025-04-05,Test credit card,Oakleaf Market,-89.92,Groceries
+2025-04-06,Test current account,Juniper Café,-40.89,Eating out
+2025-04-07,Test credit card,Fable Books,-20.86,Other
+2025-04-07,Test credit card,Lime Pantry,-26.83,Groceries
+2025-04-08,Test credit card,Copper Cinema,-35.70,Entertainment
+2025-04-09,Test current account,Harbour Kitchen,-61.77,Eating out
+2025-04-09,Test credit card,Northbank Fuel,-60.74,Fuel
+2025-04-10,Test credit card,Alder Hardware,-42.71,Home and garden
+2025-04-11,Test credit card,Oakleaf Market,-81.68,Groceries
+2025-04-11,Test current account,Juniper Café,-32.65,Eating out
+2025-04-12,Test credit card,Fable Books,-36.62,Other
+2025-04-13,Test credit card,Lime Pantry,-42.59,Groceries
+2025-04-13,Test credit card,Copper Cinema,-51.46,Entertainment
+2025-04-14,Test current account,Harbour Kitchen,-77.53,Eating out
+2025-04-15,Test credit card,Northbank Fuel,-52.50,Fuel
+2025-04-15,Test credit card,Alder Hardware,-34.47,Home and garden
+2025-04-15,Test current account,Regular drawings,3239.57,Partnership
+2025-04-16,Test credit card,Oakleaf Market,-73.44,Groceries
+2025-04-17,Test current account,Juniper Café,-24.41,Eating out
+2025-04-17,Test credit card,Fable Books,-28.38,Other
+2025-04-18,Test credit card,Lime Pantry,-34.35,Groceries
+2025-04-19,Test credit card,Copper Cinema,-43.22,Entertainment
+2025-04-19,Test current account,Harbour Kitchen,-69.29,Eating out
+2025-04-20,Test credit card,Northbank Fuel,-68.26,Fuel
+2025-04-21,Test credit card,Alder Hardware,-50.23,Home and garden
+2025-04-21,Test credit card,Oakleaf Market,-89.20,Groceries
+2025-04-22,Test current account,Juniper Café,-40.17,Eating out
+2025-04-23,Test credit card,Fable Books,-20.14,Other
+2025-04-23,Test credit card,Lime Pantry,-26.11,Groceries
+2025-04-24,Test credit card,Copper Cinema,-34.98,Entertainment
+2025-04-25,Test current account,Harbour Kitchen,-61.05,Eating out
+2025-04-25,Test credit card,Northbank Fuel,-60.02,Fuel
+2025-04-25,Test current account,Salary,4325.00,Employment
+2025-04-26,Test credit card,Alder Hardware,-41.99,Home and garden
+2025-04-27,Test credit card,Oakleaf Market,-80.96,Groceries
+2025-04-28,Test credit card,Alder Hardware,23.69,Home and garden
+2025-04-28,Test current account,Test card repayment,-657.37,Transfer
+2025-04-28,Test credit card,Test card repayment,657.37,Transfer
+2025-05-01,Test current account,Copper Cinema,-40.74,Entertainment
+2025-05-01,Test credit card,Harbour Kitchen,-66.81,Eating out
+2025-05-02,Test credit card,Northbank Fuel,-65.78,Fuel
+2025-05-03,Test credit card,Alder Hardware,-47.75,Home and garden
+2025-05-03,Test current account,Oakleaf Market,-86.72,Groceries
+2025-05-04,Test credit card,Juniper Café,-37.69,Eating out
+2025-05-05,Test credit card,Fable Books,-41.66,Other
+2025-05-05,Test credit card,Lime Pantry,-23.63,Groceries
+2025-05-06,Test current account,Copper Cinema,-32.50,Entertainment
+2025-05-07,Test credit card,Harbour Kitchen,-58.57,Eating out
+2025-05-07,Test credit card,Northbank Fuel,-57.54,Fuel
+2025-05-08,Test credit card,Alder Hardware,-39.51,Home and garden
+2025-05-09,Test current account,Oakleaf Market,-78.48,Groceries
+2025-05-09,Test credit card,Juniper Café,-29.45,Eating out
+2025-05-10,Test credit card,Fable Books,-33.42,Other
+2025-05-11,Test credit card,Lime Pantry,-39.39,Groceries
+2025-05-11,Test current account,Copper Cinema,-48.26,Entertainment
+2025-05-12,Test credit card,Harbour Kitchen,-74.33,Eating out
+2025-05-13,Test credit card,Northbank Fuel,-73.30,Fuel
+2025-05-13,Test credit card,Alder Hardware,-31.27,Home and garden
+2025-05-14,Test current account,Oakleaf Market,-70.24,Groceries
+2025-05-15,Test credit card,Juniper Café,-21.21,Eating out
+2025-05-15,Test credit card,Fable Books,-25.18,Other
+2025-05-15,Test current account,Regular drawings,3312.76,Partnership
+2025-05-16,Test credit card,Lime Pantry,-31.15,Groceries
+2025-05-17,Test current account,Copper Cinema,-40.02,Entertainment
+2025-05-17,Test credit card,Harbour Kitchen,-66.09,Eating out
+2025-05-18,Test credit card,Northbank Fuel,-65.06,Fuel
+2025-05-19,Test credit card,Alder Hardware,-47.03,Home and garden
+2025-05-19,Test current account,Oakleaf Market,-86.00,Groceries
+2025-05-20,Test credit card,Juniper Café,-36.97,Eating out
+2025-05-21,Test credit card,Fable Books,-40.94,Other
+2025-05-21,Test credit card,Lime Pantry,-46.91,Groceries
+2025-05-22,Test current account,Copper Cinema,-31.78,Entertainment
+2025-05-23,Test credit card,Harbour Kitchen,-57.85,Eating out
+2025-05-23,Test credit card,Northbank Fuel,-56.82,Fuel
+2025-05-24,Test credit card,Alder Hardware,-38.79,Home and garden
+2025-05-25,Test current account,Oakleaf Market,-77.76,Groceries
+2025-05-25,Test credit card,Juniper Café,-28.73,Eating out
+2025-05-25,Test current account,Salary,4325.00,Employment
+2025-05-26,Test credit card,Fable Books,-32.70,Other
+2025-05-27,Test credit card,Lime Pantry,-38.67,Groceries
+2025-05-28,Test credit card,Alder Hardware,25.62,Home and garden
+2025-05-28,Test current account,Test card repayment,-663.16,Transfer
+2025-05-28,Test credit card,Test card repayment,663.16,Transfer
+2025-06-01,Test current account,Alder Hardware,-44.55,Home and garden
+2025-06-01,Test credit card,Oakleaf Market,-83.52,Groceries
+2025-06-02,Test credit card,Juniper Café,-34.49,Eating out
+2025-06-03,Test credit card,Fable Books,-38.46,Other
+2025-06-03,Test current account,Lime Pantry,-44.43,Groceries
+2025-06-04,Test credit card,Copper Cinema,-53.30,Entertainment
+2025-06-05,Test credit card,Harbour Kitchen,-55.37,Eating out
+2025-06-05,Test credit card,Northbank Fuel,-54.34,Fuel
+2025-06-06,Test current account,Alder Hardware,-36.31,Home and garden
+2025-06-07,Test credit card,Oakleaf Market,-75.28,Groceries
+2025-06-07,Test credit card,Juniper Café,-26.25,Eating out
+2025-06-08,Test credit card,Fable Books,-30.22,Other
+2025-06-09,Test current account,Lime Pantry,-36.19,Groceries
+2025-06-09,Test credit card,Copper Cinema,-45.06,Entertainment
+2025-06-10,Test credit card,Harbour Kitchen,-71.13,Eating out
+2025-06-11,Test credit card,Northbank Fuel,-70.10,Fuel
+2025-06-11,Test current account,Alder Hardware,-52.07,Home and garden
+2025-06-12,Test credit card,Oakleaf Market,-91.04,Groceries
+2025-06-13,Test credit card,Juniper Café,-18.01,Eating out
+2025-06-13,Test credit card,Fable Books,-21.98,Other
+2025-06-14,Test current account,Lime Pantry,-27.95,Groceries
+2025-06-15,Test credit card,Copper Cinema,-36.82,Entertainment
+2025-06-15,Test credit card,Harbour Kitchen,-62.89,Eating out
+2025-06-15,Test current account,Regular drawings,3385.95,Partnership
+2025-06-16,Test credit card,Northbank Fuel,-61.86,Fuel
+2025-06-17,Test current account,Alder Hardware,-43.83,Home and garden
+2025-06-17,Test credit card,Oakleaf Market,-82.80,Groceries
+2025-06-18,Test credit card,Juniper Café,-33.77,Eating out
+2025-06-19,Test credit card,Fable Books,-37.74,Other
+2025-06-19,Test current account,Lime Pantry,-43.71,Groceries
+2025-06-20,Test credit card,Copper Cinema,-52.58,Entertainment
+2025-06-21,Test credit card,Harbour Kitchen,-54.65,Eating out
+2025-06-21,Test credit card,Northbank Fuel,-53.62,Fuel
+2025-06-22,Test current account,Alder Hardware,-35.59,Home and garden
+2025-06-23,Test credit card,Oakleaf Market,-74.56,Groceries
+2025-06-23,Test credit card,Juniper Café,-25.53,Eating out
+2025-06-24,Test credit card,Fable Books,-29.50,Other
+2025-06-25,Test current account,Lime Pantry,-35.47,Groceries
+2025-06-25,Test credit card,Copper Cinema,-44.34,Entertainment
+2025-06-25,Test current account,Salary,4325.00,Employment
+2025-06-26,Test credit card,Harbour Kitchen,-70.41,Eating out
+2025-06-27,Test credit card,Northbank Fuel,-69.38,Fuel
+2025-06-28,Test credit card,Alder Hardware,27.55,Home and garden
+2025-06-28,Test current account,Test card repayment,-668.95,Transfer
+2025-06-28,Test credit card,Test card repayment,668.95,Transfer
+2025-07-01,Test current account,Fable Books,-35.26,Other
+2025-07-01,Test credit card,Lime Pantry,-41.23,Groceries
+2025-07-02,Test credit card,Copper Cinema,-50.10,Entertainment
+2025-07-03,Test credit card,Harbour Kitchen,-76.17,Eating out
+2025-07-03,Test current account,Northbank Fuel,-51.14,Fuel
+2025-07-04,Test credit card,Alder Hardware,-33.11,Home and garden
+2025-07-05,Test credit card,Oakleaf Market,-72.08,Groceries
+2025-07-05,Test credit card,Juniper Café,-23.05,Eating out
+2025-07-06,Test current account,Fable Books,-27.02,Other
+2025-07-07,Test credit card,Lime Pantry,-32.99,Groceries
+2025-07-07,Test credit card,Copper Cinema,-41.86,Entertainment
+2025-07-08,Test credit card,Harbour Kitchen,-67.93,Eating out
+2025-07-09,Test current account,Northbank Fuel,-66.90,Fuel
+2025-07-09,Test credit card,Alder Hardware,-48.87,Home and garden
+2025-07-10,Test credit card,Oakleaf Market,-87.84,Groceries
+2025-07-11,Test credit card,Juniper Café,-38.81,Eating out
+2025-07-11,Test current account,Fable Books,-42.78,Other
+2025-07-12,Test credit card,Lime Pantry,-24.75,Groceries
+2025-07-13,Test credit card,Copper Cinema,-33.62,Entertainment
+2025-07-13,Test credit card,Harbour Kitchen,-59.69,Eating out
+2025-07-14,Test current account,Northbank Fuel,-58.66,Fuel
+2025-07-15,Test credit card,Alder Hardware,-40.63,Home and garden
+2025-07-15,Test credit card,Oakleaf Market,-79.60,Groceries
+2025-07-15,Test current account,Regular drawings,3459.14,Partnership
+2025-07-16,Test credit card,Juniper Café,-30.57,Eating out
+2025-07-17,Test current account,Fable Books,-34.54,Other
+2025-07-17,Test credit card,Lime Pantry,-40.51,Groceries
+2025-07-18,Test credit card,Copper Cinema,-49.38,Entertainment
+2025-07-19,Test credit card,Harbour Kitchen,-75.45,Eating out
+2025-07-19,Test current account,Northbank Fuel,-74.42,Fuel
+2025-07-20,Test credit card,Alder Hardware,-32.39,Home and garden
+2025-07-21,Test credit card,Oakleaf Market,-71.36,Groceries
+2025-07-21,Test credit card,Juniper Café,-22.33,Eating out
+2025-07-22,Test current account,Fable Books,-26.30,Other
+2025-07-23,Test credit card,Lime Pantry,-32.27,Groceries
+2025-07-23,Test credit card,Copper Cinema,-41.14,Entertainment
+2025-07-24,Test credit card,Harbour Kitchen,-67.21,Eating out
+2025-07-25,Test current account,Northbank Fuel,-66.18,Fuel
+2025-07-25,Test credit card,Alder Hardware,-48.15,Home and garden
+2025-07-25,Test current account,Salary,4325.00,Employment
+2025-07-26,Test credit card,Oakleaf Market,-87.12,Groceries
+2025-07-27,Test credit card,Juniper Café,-38.09,Eating out
+2025-07-28,Test credit card,Alder Hardware,29.48,Home and garden
+2025-07-28,Test current account,Test card repayment,-674.74,Transfer
+2025-07-28,Test credit card,Test card repayment,674.74,Transfer
+2025-08-01,Test current account,Harbour Kitchen,-72.97,Eating out
+2025-08-01,Test credit card,Northbank Fuel,-71.94,Fuel
+2025-08-02,Test credit card,Alder Hardware,-53.91,Home and garden
+2025-08-03,Test credit card,Oakleaf Market,-68.88,Groceries
+2025-08-03,Test current account,Juniper Café,-19.85,Eating out
+2025-08-04,Test credit card,Fable Books,-23.82,Other
+2025-08-05,Test credit card,Lime Pantry,-29.79,Groceries
+2025-08-05,Test credit card,Copper Cinema,-38.66,Entertainment
+2025-08-06,Test current account,Harbour Kitchen,-64.73,Eating out
+2025-08-07,Test credit card,Northbank Fuel,-63.70,Fuel
+2025-08-07,Test credit card,Alder Hardware,-45.67,Home and garden
+2025-08-08,Test credit card,Oakleaf Market,-84.64,Groceries
+2025-08-09,Test current account,Juniper Café,-35.61,Eating out
+2025-08-09,Test credit card,Fable Books,-39.58,Other
+2025-08-10,Test credit card,Lime Pantry,-45.55,Groceries
+2025-08-11,Test credit card,Copper Cinema,-30.42,Entertainment
+2025-08-11,Test current account,Harbour Kitchen,-56.49,Eating out
+2025-08-12,Test credit card,Northbank Fuel,-55.46,Fuel
+2025-08-13,Test credit card,Alder Hardware,-37.43,Home and garden
+2025-08-13,Test credit card,Oakleaf Market,-76.40,Groceries
+2025-08-14,Test current account,Juniper Café,-27.37,Eating out
+2025-08-15,Test credit card,Fable Books,-31.34,Other
+2025-08-15,Test credit card,Lime Pantry,-37.31,Groceries
+2025-08-15,Test current account,Regular drawings,3532.33,Partnership
+2025-08-16,Test credit card,Copper Cinema,-46.18,Entertainment
+2025-08-17,Test current account,Harbour Kitchen,-72.25,Eating out
+2025-08-17,Test credit card,Northbank Fuel,-71.22,Fuel
+2025-08-18,Test credit card,Alder Hardware,-53.19,Home and garden
+2025-08-19,Test credit card,Oakleaf Market,-68.16,Groceries
+2025-08-19,Test current account,Juniper Café,-19.13,Eating out
+2025-08-20,Test credit card,Fable Books,-23.10,Other
+2025-08-21,Test credit card,Lime Pantry,-29.07,Groceries
+2025-08-21,Test credit card,Copper Cinema,-37.94,Entertainment
+2025-08-22,Test current account,Harbour Kitchen,-64.01,Eating out
+2025-08-23,Test credit card,Northbank Fuel,-62.98,Fuel
+2025-08-23,Test credit card,Alder Hardware,-44.95,Home and garden
+2025-08-24,Test credit card,Oakleaf Market,-83.92,Groceries
+2025-08-25,Test current account,Juniper Café,-34.89,Eating out
+2025-08-25,Test credit card,Fable Books,-38.86,Other
+2025-08-25,Test current account,Salary,4325.00,Employment
+2025-08-26,Test credit card,Lime Pantry,-44.83,Groceries
+2025-08-27,Test credit card,Copper Cinema,-53.70,Entertainment
+2025-08-28,Test credit card,Alder Hardware,31.41,Home and garden
+2025-08-28,Test current account,Test card repayment,-680.53,Transfer
+2025-08-28,Test credit card,Test card repayment,680.53,Transfer
+2025-09-01,Test current account,Oakleaf Market,-89.68,Groceries
+2025-09-01,Test credit card,Juniper Café,-40.65,Eating out
+2025-09-02,Test credit card,Fable Books,-20.62,Other
+2025-09-03,Test credit card,Lime Pantry,-26.59,Groceries
+2025-09-03,Test current account,Copper Cinema,-35.46,Entertainment
+2025-09-04,Test credit card,Harbour Kitchen,-61.53,Eating out
+2025-09-05,Test credit card,Northbank Fuel,-60.50,Fuel
+2025-09-05,Test credit card,Alder Hardware,-42.47,Home and garden
+2025-09-06,Test current account,Oakleaf Market,-81.44,Groceries
+2025-09-07,Test credit card,Juniper Café,-32.41,Eating out
+2025-09-07,Test credit card,Fable Books,-36.38,Other
+2025-09-08,Test credit card,Lime Pantry,-42.35,Groceries
+2025-09-09,Test current account,Copper Cinema,-51.22,Entertainment
+2025-09-09,Test credit card,Harbour Kitchen,-77.29,Eating out
+2025-09-10,Test credit card,Northbank Fuel,-52.26,Fuel
+2025-09-11,Test credit card,Alder Hardware,-34.23,Home and garden
+2025-09-11,Test current account,Oakleaf Market,-73.20,Groceries
+2025-09-12,Test credit card,Juniper Café,-24.17,Eating out
+2025-09-13,Test credit card,Fable Books,-28.14,Other
+2025-09-13,Test credit card,Lime Pantry,-34.11,Groceries
+2025-09-14,Test current account,Copper Cinema,-42.98,Entertainment
+2025-09-15,Test credit card,Harbour Kitchen,-69.05,Eating out
+2025-09-15,Test credit card,Northbank Fuel,-68.02,Fuel
+2025-09-15,Test current account,Regular drawings,3605.52,Partnership
+2025-09-16,Test credit card,Alder Hardware,-49.99,Home and garden
+2025-09-17,Test current account,Oakleaf Market,-88.96,Groceries
+2025-09-17,Test credit card,Juniper Café,-39.93,Eating out
+2025-09-18,Test credit card,Fable Books,-19.90,Other
+2025-09-19,Test credit card,Lime Pantry,-25.87,Groceries
+2025-09-19,Test current account,Copper Cinema,-34.74,Entertainment
+2025-09-20,Test credit card,Harbour Kitchen,-60.81,Eating out
+2025-09-20,Test current account,Equalisation,1212.00,Partnership
+2025-09-21,Test credit card,Northbank Fuel,-59.78,Fuel
+2025-09-21,Test credit card,Alder Hardware,-41.75,Home and garden
+2025-09-22,Test current account,Oakleaf Market,-80.72,Groceries
+2025-09-23,Test credit card,Juniper Café,-31.69,Eating out
+2025-09-23,Test credit card,Fable Books,-35.66,Other
+2025-09-24,Test credit card,Lime Pantry,-41.63,Groceries
+2025-09-25,Test current account,Copper Cinema,-50.50,Entertainment
+2025-09-25,Test credit card,Harbour Kitchen,-76.57,Eating out
+2025-09-25,Test current account,Salary,4325.00,Employment
+2025-09-26,Test credit card,Northbank Fuel,-51.54,Fuel
+2025-09-27,Test credit card,Alder Hardware,-33.51,Home and garden
+2025-09-28,Test credit card,Alder Hardware,33.34,Home and garden
+2025-09-28,Test current account,Test card repayment,-686.32,Transfer
+2025-09-28,Test credit card,Test card repayment,686.32,Transfer
+2025-10-01,Test current account,Lime Pantry,-23.39,Groceries
+2025-10-01,Test credit card,Copper Cinema,-32.26,Entertainment
+2025-10-02,Test credit card,Harbour Kitchen,-58.33,Eating out
+2025-10-03,Test credit card,Northbank Fuel,-57.30,Fuel
+2025-10-03,Test current account,Alder Hardware,-39.27,Home and garden
+2025-10-04,Test credit card,Oakleaf Market,-78.24,Groceries
+2025-10-05,Test credit card,Juniper Café,-29.21,Eating out
+2025-10-05,Test credit card,Fable Books,-33.18,Other
+2025-10-06,Test current account,Lime Pantry,-39.15,Groceries
+2025-10-07,Test credit card,Copper Cinema,-48.02,Entertainment
+2025-10-07,Test credit card,Harbour Kitchen,-74.09,Eating out
+2025-10-08,Test credit card,Northbank Fuel,-73.06,Fuel
+2025-10-09,Test current account,Alder Hardware,-31.03,Home and garden
+2025-10-09,Test credit card,Oakleaf Market,-70.00,Groceries
+2025-10-10,Test credit card,Juniper Café,-20.97,Eating out
+2025-10-11,Test credit card,Fable Books,-24.94,Other
+2025-10-11,Test current account,Lime Pantry,-30.91,Groceries
+2025-10-12,Test credit card,Copper Cinema,-39.78,Entertainment
+2025-10-13,Test credit card,Harbour Kitchen,-65.85,Eating out
+2025-10-13,Test credit card,Northbank Fuel,-64.82,Fuel
+2025-10-14,Test current account,Alder Hardware,-46.79,Home and garden
+2025-10-15,Test credit card,Oakleaf Market,-85.76,Groceries
+2025-10-15,Test credit card,Juniper Café,-36.73,Eating out
+2025-10-15,Test current account,Regular drawings,3678.71,Partnership
+2025-10-16,Test credit card,Fable Books,-40.70,Other
+2025-10-17,Test current account,Lime Pantry,-46.67,Groceries
+2025-10-17,Test credit card,Copper Cinema,-31.54,Entertainment
+2025-10-18,Test credit card,Harbour Kitchen,-57.61,Eating out
+2025-10-19,Test credit card,Northbank Fuel,-56.58,Fuel
+2025-10-19,Test current account,Alder Hardware,-38.55,Home and garden
+2025-10-20,Test credit card,Oakleaf Market,-77.52,Groceries
+2025-10-21,Test credit card,Juniper Café,-28.49,Eating out
+2025-10-21,Test credit card,Fable Books,-32.46,Other
+2025-10-22,Test current account,Lime Pantry,-38.43,Groceries
+2025-10-23,Test credit card,Copper Cinema,-47.30,Entertainment
+2025-10-23,Test credit card,Harbour Kitchen,-73.37,Eating out
+2025-10-24,Test credit card,Northbank Fuel,-72.34,Fuel
+2025-10-25,Test current account,Alder Hardware,-54.31,Home and garden
+2025-10-25,Test credit card,Oakleaf Market,-69.28,Groceries
+2025-10-25,Test current account,Salary,4325.00,Employment
+2025-10-26,Test credit card,Juniper Café,-20.25,Eating out
+2025-10-27,Test credit card,Fable Books,-24.22,Other
+2025-10-28,Test credit card,Alder Hardware,35.27,Home and garden
+2025-10-28,Test current account,Test card repayment,-692.11,Transfer
+2025-10-28,Test credit card,Test card repayment,692.11,Transfer
+2025-11-01,Test current account,Northbank Fuel,-54.10,Fuel
+2025-11-01,Test credit card,Alder Hardware,-36.07,Home and garden
+2025-11-02,Test credit card,Oakleaf Market,-75.04,Groceries
+2025-11-03,Test credit card,Juniper Café,-26.01,Eating out
+2025-11-03,Test current account,Fable Books,-29.98,Other
+2025-11-04,Test credit card,Lime Pantry,-35.95,Groceries
+2025-11-05,Test credit card,Copper Cinema,-44.82,Entertainment
+2025-11-05,Test credit card,Harbour Kitchen,-70.89,Eating out
+2025-11-06,Test current account,Northbank Fuel,-69.86,Fuel
+2025-11-07,Test credit card,Alder Hardware,-51.83,Home and garden
+2025-11-07,Test credit card,Oakleaf Market,-90.80,Groceries
+2025-11-08,Test credit card,Juniper Café,-17.77,Eating out
+2025-11-09,Test current account,Fable Books,-21.74,Other
+2025-11-09,Test credit card,Lime Pantry,-27.71,Groceries
+2025-11-10,Test credit card,Copper Cinema,-36.58,Entertainment
+2025-11-11,Test credit card,Harbour Kitchen,-62.65,Eating out
+2025-11-11,Test current account,Northbank Fuel,-61.62,Fuel
+2025-11-12,Test credit card,Alder Hardware,-43.59,Home and garden
+2025-11-13,Test credit card,Oakleaf Market,-82.56,Groceries
+2025-11-13,Test credit card,Juniper Café,-33.53,Eating out
+2025-11-14,Test current account,Fable Books,-37.50,Other
+2025-11-15,Test credit card,Lime Pantry,-43.47,Groceries
+2025-11-15,Test credit card,Copper Cinema,-52.34,Entertainment
+2025-11-15,Test current account,Regular drawings,3041.90,Partnership
+2025-11-16,Test credit card,Harbour Kitchen,-54.41,Eating out
+2025-11-17,Test current account,Northbank Fuel,-53.38,Fuel
+2025-11-17,Test credit card,Alder Hardware,-35.35,Home and garden
+2025-11-18,Test credit card,Oakleaf Market,-74.32,Groceries
+2025-11-19,Test credit card,Juniper Café,-25.29,Eating out
+2025-11-19,Test current account,Fable Books,-29.26,Other
+2025-11-20,Test credit card,Lime Pantry,-35.23,Groceries
+2025-11-21,Test credit card,Copper Cinema,-44.10,Entertainment
+2025-11-21,Test credit card,Harbour Kitchen,-70.17,Eating out
+2025-11-22,Test current account,Northbank Fuel,-69.14,Fuel
+2025-11-23,Test credit card,Alder Hardware,-51.11,Home and garden
+2025-11-23,Test credit card,Oakleaf Market,-90.08,Groceries
+2025-11-24,Test credit card,Juniper Café,-17.05,Eating out
+2025-11-25,Test current account,Fable Books,-21.02,Other
+2025-11-25,Test credit card,Lime Pantry,-26.99,Groceries
+2025-11-25,Test current account,Salary,4325.00,Employment
+2025-11-26,Test credit card,Copper Cinema,-35.86,Entertainment
+2025-11-27,Test credit card,Harbour Kitchen,-61.93,Eating out
+2025-11-27,Test current account,Bonus,1435.00,Employment
+2025-11-28,Test credit card,Alder Hardware,37.20,Home and garden
+2025-11-28,Test current account,Test card repayment,-697.90,Transfer
+2025-11-28,Test credit card,Test card repayment,697.90,Transfer
+2025-12-01,Test current account,Juniper Café,-22.81,Eating out
+2025-12-01,Test credit card,Fable Books,-26.78,Other
+2025-12-02,Test credit card,Lime Pantry,-32.75,Groceries
+2025-12-03,Test credit card,Copper Cinema,-41.62,Entertainment
+2025-12-03,Test current account,Harbour Kitchen,-67.69,Eating out
+2025-12-04,Test credit card,Northbank Fuel,-66.66,Fuel
+2025-12-05,Test credit card,Alder Hardware,-48.63,Home and garden
+2025-12-05,Test credit card,Oakleaf Market,-87.60,Groceries
+2025-12-06,Test current account,Juniper Café,-38.57,Eating out
+2025-12-07,Test credit card,Fable Books,-42.54,Other
+2025-12-07,Test credit card,Lime Pantry,-24.51,Groceries
+2025-12-08,Test credit card,Copper Cinema,-33.38,Entertainment
+2025-12-09,Test current account,Harbour Kitchen,-59.45,Eating out
+2025-12-09,Test credit card,Northbank Fuel,-58.42,Fuel
+2025-12-10,Test credit card,Alder Hardware,-40.39,Home and garden
+2025-12-11,Test credit card,Oakleaf Market,-79.36,Groceries
+2025-12-11,Test current account,Juniper Café,-30.33,Eating out
+2025-12-12,Test credit card,Fable Books,-34.30,Other
+2025-12-13,Test credit card,Lime Pantry,-40.27,Groceries
+2025-12-13,Test credit card,Copper Cinema,-49.14,Entertainment
+2025-12-14,Test current account,Harbour Kitchen,-75.21,Eating out
+2025-12-15,Test credit card,Northbank Fuel,-74.18,Fuel
+2025-12-15,Test credit card,Alder Hardware,-32.15,Home and garden
+2025-12-15,Test current account,Regular drawings,3115.09,Partnership
+2025-12-16,Test credit card,Oakleaf Market,-71.12,Groceries
+2025-12-17,Test current account,Juniper Café,-22.09,Eating out
+2025-12-17,Test credit card,Fable Books,-26.06,Other
+2025-12-18,Test credit card,Lime Pantry,-32.03,Groceries
+2025-12-19,Test credit card,Copper Cinema,-40.90,Entertainment
+2025-12-19,Test current account,Harbour Kitchen,-66.97,Eating out
+2025-12-20,Test credit card,Northbank Fuel,-65.94,Fuel
+2025-12-21,Test credit card,Alder Hardware,-47.91,Home and garden
+2025-12-21,Test credit card,Oakleaf Market,-86.88,Groceries
+2025-12-22,Test current account,Juniper Café,-37.85,Eating out
+2025-12-23,Test credit card,Fable Books,-41.82,Other
+2025-12-23,Test credit card,Lime Pantry,-23.79,Groceries
+2025-12-24,Test credit card,Copper Cinema,-32.66,Entertainment
+2025-12-25,Test current account,Harbour Kitchen,-58.73,Eating out
+2025-12-25,Test credit card,Northbank Fuel,-57.70,Fuel
+2025-12-25,Test current account,Salary,4325.00,Employment
+2025-12-26,Test credit card,Alder Hardware,-39.67,Home and garden
+2025-12-27,Test credit card,Oakleaf Market,-78.64,Groceries
+2025-12-28,Test credit card,Alder Hardware,39.13,Home and garden
+2025-12-28,Test current account,Test card repayment,-703.69,Transfer
+2025-12-28,Test credit card,Test card repayment,703.69,Transfer
+2026-01-01,Test current account,Copper Cinema,-38.42,Entertainment
+2026-01-01,Test credit card,Harbour Kitchen,-64.49,Eating out
+2026-01-02,Test credit card,Northbank Fuel,-63.46,Fuel
+2026-01-03,Test credit card,Alder Hardware,-45.43,Home and garden
+2026-01-03,Test current account,Oakleaf Market,-84.40,Groceries
+2026-01-04,Test credit card,Juniper Café,-35.37,Eating out
+2026-01-05,Test credit card,Fable Books,-39.34,Other
+2026-01-05,Test credit card,Lime Pantry,-45.31,Groceries
+2026-01-06,Test current account,Copper Cinema,-30.18,Entertainment
+2026-01-07,Test credit card,Harbour Kitchen,-56.25,Eating out
+2026-01-07,Test credit card,Northbank Fuel,-55.22,Fuel
+2026-01-08,Test credit card,Alder Hardware,-37.19,Home and garden
+2026-01-09,Test current account,Oakleaf Market,-76.16,Groceries
+2026-01-09,Test credit card,Juniper Café,-27.13,Eating out
+2026-01-10,Test credit card,Fable Books,-31.10,Other
+2026-01-11,Test credit card,Lime Pantry,-37.07,Groceries
+2026-01-11,Test current account,Copper Cinema,-45.94,Entertainment
+2026-01-12,Test credit card,Harbour Kitchen,-72.01,Eating out
+2026-01-13,Test credit card,Northbank Fuel,-70.98,Fuel
+2026-01-13,Test credit card,Alder Hardware,-52.95,Home and garden
+2026-01-14,Test current account,Oakleaf Market,-91.92,Groceries
+2026-01-15,Test credit card,Juniper Café,-18.89,Eating out
+2026-01-15,Test credit card,Fable Books,-22.86,Other
+2026-01-15,Test current account,Regular drawings,3188.28,Partnership
+2026-01-16,Test credit card,Lime Pantry,-28.83,Groceries
+2026-01-17,Test current account,Copper Cinema,-37.70,Entertainment
+2026-01-17,Test credit card,Harbour Kitchen,-63.77,Eating out
+2026-01-18,Test credit card,Northbank Fuel,-62.74,Fuel
+2026-01-19,Test credit card,Alder Hardware,-44.71,Home and garden
+2026-01-19,Test current account,Oakleaf Market,-83.68,Groceries
+2026-01-20,Test credit card,Juniper Café,-34.65,Eating out
+2026-01-21,Test credit card,Fable Books,-38.62,Other
+2026-01-21,Test credit card,Lime Pantry,-44.59,Groceries
+2026-01-22,Test current account,Copper Cinema,-53.46,Entertainment
+2026-01-23,Test credit card,Harbour Kitchen,-55.53,Eating out
+2026-01-23,Test credit card,Northbank Fuel,-54.50,Fuel
+2026-01-24,Test credit card,Alder Hardware,-36.47,Home and garden
+2026-01-25,Test current account,Oakleaf Market,-75.44,Groceries
+2026-01-25,Test credit card,Juniper Café,-26.41,Eating out
+2026-01-25,Test current account,Salary,4510.00,Employment
+2026-01-26,Test credit card,Fable Books,-30.38,Other
+2026-01-27,Test credit card,Lime Pantry,-36.35,Groceries
+2026-01-28,Test credit card,Alder Hardware,41.06,Home and garden
+2026-01-28,Test current account,Test card repayment,-709.48,Transfer
+2026-01-28,Test credit card,Test card repayment,709.48,Transfer
+2026-02-01,Test current account,Alder Hardware,-42.23,Home and garden
+2026-02-01,Test credit card,Oakleaf Market,-81.20,Groceries
+2026-02-02,Test credit card,Juniper Café,-32.17,Eating out
+2026-02-03,Test credit card,Fable Books,-36.14,Other
+2026-02-03,Test current account,Lime Pantry,-42.11,Groceries
+2026-02-04,Test credit card,Copper Cinema,-50.98,Entertainment
+2026-02-05,Test credit card,Harbour Kitchen,-77.05,Eating out
+2026-02-05,Test credit card,Northbank Fuel,-52.02,Fuel
+2026-02-06,Test current account,Alder Hardware,-33.99,Home and garden
+2026-02-07,Test credit card,Oakleaf Market,-72.96,Groceries
+2026-02-07,Test credit card,Juniper Café,-23.93,Eating out
+2026-02-08,Test credit card,Fable Books,-27.90,Other
+2026-02-09,Test current account,Lime Pantry,-33.87,Groceries
+2026-02-09,Test credit card,Copper Cinema,-42.74,Entertainment
+2026-02-10,Test credit card,Harbour Kitchen,-68.81,Eating out
+2026-02-11,Test credit card,Northbank Fuel,-67.78,Fuel
+2026-02-11,Test current account,Alder Hardware,-49.75,Home and garden
+2026-02-12,Test credit card,Oakleaf Market,-88.72,Groceries
+2026-02-13,Test credit card,Juniper Café,-39.69,Eating out
+2026-02-13,Test credit card,Fable Books,-19.66,Other
+2026-02-14,Test current account,Lime Pantry,-25.63,Groceries
+2026-02-15,Test credit card,Copper Cinema,-34.50,Entertainment
+2026-02-15,Test credit card,Harbour Kitchen,-60.57,Eating out
+2026-02-15,Test current account,Regular drawings,3261.47,Partnership
+2026-02-16,Test credit card,Northbank Fuel,-59.54,Fuel
+2026-02-17,Test current account,Alder Hardware,-41.51,Home and garden
+2026-02-17,Test credit card,Oakleaf Market,-80.48,Groceries
+2026-02-18,Test credit card,Juniper Café,-31.45,Eating out
+2026-02-19,Test credit card,Fable Books,-35.42,Other
+2026-02-19,Test current account,Lime Pantry,-41.39,Groceries
+2026-02-20,Test credit card,Copper Cinema,-50.26,Entertainment
+2026-02-21,Test credit card,Harbour Kitchen,-76.33,Eating out
+2026-02-21,Test credit card,Northbank Fuel,-51.30,Fuel
+2026-02-22,Test current account,Alder Hardware,-33.27,Home and garden
+2026-02-23,Test credit card,Oakleaf Market,-72.24,Groceries
+2026-02-23,Test credit card,Juniper Café,-23.21,Eating out
+2026-02-24,Test credit card,Fable Books,-27.18,Other
+2026-02-25,Test current account,Lime Pantry,-33.15,Groceries
+2026-02-25,Test credit card,Copper Cinema,-42.02,Entertainment
+2026-02-25,Test current account,Salary,4510.00,Employment
+2026-02-26,Test credit card,Harbour Kitchen,-68.09,Eating out
+2026-02-27,Test credit card,Northbank Fuel,-67.06,Fuel
+2026-02-28,Test credit card,Alder Hardware,42.99,Home and garden
+2026-02-28,Test current account,Test card repayment,-715.27,Transfer
+2026-02-28,Test credit card,Test card repayment,715.27,Transfer
+2026-03-01,Test current account,Fable Books,-32.94,Other
+2026-03-01,Test credit card,Lime Pantry,-38.91,Groceries
+2026-03-02,Test credit card,Copper Cinema,-47.78,Entertainment
+2026-03-03,Test credit card,Harbour Kitchen,-73.85,Eating out
+2026-03-03,Test current account,Northbank Fuel,-72.82,Fuel
+2026-03-04,Test credit card,Alder Hardware,-54.79,Home and garden
+2026-03-05,Test credit card,Oakleaf Market,-69.76,Groceries
+2026-03-05,Test credit card,Juniper Café,-20.73,Eating out
+2026-03-06,Test current account,Fable Books,-24.70,Other
+2026-03-07,Test credit card,Lime Pantry,-30.67,Groceries
+2026-03-07,Test credit card,Copper Cinema,-39.54,Entertainment
+2026-03-08,Test credit card,Harbour Kitchen,-65.61,Eating out
+2026-03-09,Test current account,Northbank Fuel,-64.58,Fuel
+2026-03-09,Test credit card,Alder Hardware,-46.55,Home and garden
+2026-03-10,Test credit card,Oakleaf Market,-85.52,Groceries
+2026-03-11,Test credit card,Juniper Café,-36.49,Eating out
+2026-03-11,Test current account,Fable Books,-40.46,Other
+2026-03-12,Test credit card,Lime Pantry,-46.43,Groceries
+2026-03-13,Test credit card,Copper Cinema,-31.30,Entertainment
+2026-03-13,Test credit card,Harbour Kitchen,-57.37,Eating out
+2026-03-14,Test current account,Northbank Fuel,-56.34,Fuel
+2026-03-15,Test credit card,Alder Hardware,-38.31,Home and garden
+2026-03-15,Test credit card,Oakleaf Market,-77.28,Groceries
+2026-03-15,Test current account,Regular drawings,3334.66,Partnership
+2026-03-16,Test credit card,Juniper Café,-28.25,Eating out
+2026-03-17,Test current account,Fable Books,-32.22,Other
+2026-03-17,Test credit card,Lime Pantry,-38.19,Groceries
+2026-03-18,Test credit card,Copper Cinema,-47.06,Entertainment
+2026-03-19,Test credit card,Harbour Kitchen,-73.13,Eating out
+2026-03-19,Test current account,Northbank Fuel,-72.10,Fuel
+2026-03-20,Test credit card,Alder Hardware,-54.07,Home and garden
+2026-03-20,Test current account,Equalisation,1401.00,Partnership
+2026-03-21,Test credit card,Oakleaf Market,-69.04,Groceries
+2026-03-21,Test credit card,Juniper Café,-20.01,Eating out
+2026-03-22,Test current account,Fable Books,-23.98,Other
+2026-03-23,Test credit card,Lime Pantry,-29.95,Groceries
+2026-03-23,Test credit card,Copper Cinema,-38.82,Entertainment
+2026-03-24,Test credit card,Harbour Kitchen,-64.89,Eating out
+2026-03-25,Test current account,Northbank Fuel,-63.86,Fuel
+2026-03-25,Test credit card,Alder Hardware,-45.83,Home and garden
+2026-03-25,Test current account,Salary,4510.00,Employment
+2026-03-26,Test credit card,Oakleaf Market,-84.80,Groceries
+2026-03-27,Test credit card,Juniper Café,-35.77,Eating out
+2026-03-28,Test credit card,Alder Hardware,44.92,Home and garden
+2026-03-28,Test current account,Test card repayment,-721.06,Transfer
+2026-03-28,Test credit card,Test card repayment,721.06,Transfer
+2026-04-01,Test current account,Harbour Kitchen,-70.65,Eating out
+2026-04-01,Test credit card,Northbank Fuel,-69.62,Fuel
+2026-04-02,Test credit card,Alder Hardware,-51.59,Home and garden
+2026-04-03,Test credit card,Oakleaf Market,-90.56,Groceries
+2026-04-03,Test current account,Juniper Café,-17.53,Eating out
+2026-04-04,Test credit card,Fable Books,-21.50,Other
+2026-04-05,Test credit card,Lime Pantry,-27.47,Groceries
+2026-04-05,Test credit card,Copper Cinema,-36.34,Entertainment
+2026-04-06,Test current account,Harbour Kitchen,-62.41,Eating out
+2026-04-07,Test credit card,Northbank Fuel,-61.38,Fuel
+2026-04-07,Test credit card,Alder Hardware,-43.35,Home and garden
+2026-04-08,Test credit card,Oakleaf Market,-82.32,Groceries
+2026-04-09,Test current account,Juniper Café,-33.29,Eating out
+2026-04-09,Test credit card,Fable Books,-37.26,Other
+2026-04-10,Test credit card,Lime Pantry,-43.23,Groceries
+2026-04-11,Test credit card,Copper Cinema,-52.10,Entertainment
+2026-04-11,Test current account,Harbour Kitchen,-54.17,Eating out
+2026-04-12,Test credit card,Northbank Fuel,-53.14,Fuel
+2026-04-13,Test credit card,Alder Hardware,-35.11,Home and garden
+2026-04-13,Test credit card,Oakleaf Market,-74.08,Groceries
+2026-04-14,Test current account,Juniper Café,-25.05,Eating out
+2026-04-15,Test credit card,Fable Books,-29.02,Other
+2026-04-15,Test credit card,Lime Pantry,-34.99,Groceries
+2026-04-15,Test current account,Regular drawings,3407.85,Partnership
+2026-04-16,Test credit card,Copper Cinema,-43.86,Entertainment
+2026-04-17,Test current account,Harbour Kitchen,-69.93,Eating out
+2026-04-17,Test credit card,Northbank Fuel,-68.90,Fuel
+2026-04-18,Test credit card,Alder Hardware,-50.87,Home and garden
+2026-04-19,Test credit card,Oakleaf Market,-89.84,Groceries
+2026-04-19,Test current account,Juniper Café,-40.81,Eating out
+2026-04-20,Test credit card,Fable Books,-20.78,Other
+2026-04-21,Test credit card,Lime Pantry,-26.75,Groceries
+2026-04-21,Test credit card,Copper Cinema,-35.62,Entertainment
+2026-04-22,Test current account,Harbour Kitchen,-61.69,Eating out
+2026-04-23,Test credit card,Northbank Fuel,-60.66,Fuel
+2026-04-23,Test credit card,Alder Hardware,-42.63,Home and garden
+2026-04-24,Test credit card,Oakleaf Market,-81.60,Groceries
+2026-04-25,Test current account,Juniper Café,-32.57,Eating out
+2026-04-25,Test credit card,Fable Books,-36.54,Other
+2026-04-25,Test current account,Salary,4510.00,Employment
+2026-04-26,Test credit card,Lime Pantry,-42.51,Groceries
+2026-04-27,Test credit card,Copper Cinema,-51.38,Entertainment
+2026-04-28,Test credit card,Alder Hardware,46.85,Home and garden
+2026-04-28,Test current account,Test card repayment,-726.85,Transfer
+2026-04-28,Test credit card,Test card repayment,726.85,Transfer
+2026-05-01,Test current account,Oakleaf Market,-87.36,Groceries
+2026-05-01,Test credit card,Juniper Café,-38.33,Eating out
+2026-05-02,Test credit card,Fable Books,-42.30,Other
+2026-05-03,Test credit card,Lime Pantry,-24.27,Groceries
+2026-05-03,Test current account,Copper Cinema,-33.14,Entertainment
+2026-05-04,Test credit card,Harbour Kitchen,-59.21,Eating out
+2026-05-05,Test credit card,Northbank Fuel,-58.18,Fuel
+2026-05-05,Test credit card,Alder Hardware,-40.15,Home and garden
+2026-05-06,Test current account,Oakleaf Market,-79.12,Groceries
+2026-05-07,Test credit card,Juniper Café,-30.09,Eating out
+2026-05-07,Test credit card,Fable Books,-34.06,Other
+2026-05-08,Test credit card,Lime Pantry,-40.03,Groceries
+2026-05-09,Test current account,Copper Cinema,-48.90,Entertainment
+2026-05-09,Test credit card,Harbour Kitchen,-74.97,Eating out
+2026-05-10,Test credit card,Northbank Fuel,-73.94,Fuel
+2026-05-11,Test credit card,Alder Hardware,-31.91,Home and garden
+2026-05-11,Test current account,Oakleaf Market,-70.88,Groceries
+2026-05-12,Test credit card,Juniper Café,-21.85,Eating out
+2026-05-13,Test credit card,Fable Books,-25.82,Other
+2026-05-13,Test credit card,Lime Pantry,-31.79,Groceries
+2026-05-14,Test current account,Copper Cinema,-40.66,Entertainment
+2026-05-15,Test credit card,Harbour Kitchen,-66.73,Eating out
+2026-05-15,Test credit card,Northbank Fuel,-65.70,Fuel
+2026-05-15,Test current account,Regular drawings,3481.04,Partnership
+2026-05-16,Test credit card,Alder Hardware,-47.67,Home and garden
+2026-05-17,Test current account,Oakleaf Market,-86.64,Groceries
+2026-05-17,Test credit card,Juniper Café,-37.61,Eating out
+2026-05-18,Test credit card,Fable Books,-41.58,Other
+2026-05-19,Test credit card,Lime Pantry,-23.55,Groceries
+2026-05-19,Test current account,Copper Cinema,-32.42,Entertainment
+2026-05-20,Test credit card,Harbour Kitchen,-58.49,Eating out
+2026-05-21,Test credit card,Northbank Fuel,-57.46,Fuel
+2026-05-21,Test credit card,Alder Hardware,-39.43,Home and garden
+2026-05-22,Test current account,Oakleaf Market,-78.40,Groceries
+2026-05-23,Test credit card,Juniper Café,-29.37,Eating out
+2026-05-23,Test credit card,Fable Books,-33.34,Other
+2026-05-24,Test credit card,Lime Pantry,-39.31,Groceries
+2026-05-25,Test current account,Copper Cinema,-48.18,Entertainment
+2026-05-25,Test credit card,Harbour Kitchen,-74.25,Eating out
+2026-05-25,Test current account,Salary,4510.00,Employment
+2026-05-26,Test credit card,Northbank Fuel,-73.22,Fuel
+2026-05-27,Test credit card,Alder Hardware,-31.19,Home and garden
+2026-05-28,Test credit card,Alder Hardware,18.78,Home and garden
+2026-05-28,Test current account,Test card repayment,-732.64,Transfer
+2026-05-28,Test credit card,Test card repayment,732.64,Transfer
+2026-06-01,Test current account,Lime Pantry,-45.07,Groceries
+2026-06-01,Test credit card,Copper Cinema,-29.94,Entertainment
+2026-06-02,Test credit card,Harbour Kitchen,-56.01,Eating out
+2026-06-03,Test credit card,Northbank Fuel,-54.98,Fuel
+2026-06-03,Test current account,Alder Hardware,-36.95,Home and garden
+2026-06-04,Test credit card,Oakleaf Market,-75.92,Groceries
+2026-06-05,Test credit card,Juniper Café,-26.89,Eating out
+2026-06-05,Test credit card,Fable Books,-30.86,Other
+2026-06-06,Test current account,Lime Pantry,-36.83,Groceries
+2026-06-07,Test credit card,Copper Cinema,-45.70,Entertainment
+2026-06-07,Test credit card,Harbour Kitchen,-71.77,Eating out
+2026-06-08,Test credit card,Northbank Fuel,-70.74,Fuel
+2026-06-09,Test current account,Alder Hardware,-52.71,Home and garden
+2026-06-09,Test credit card,Oakleaf Market,-91.68,Groceries
+2026-06-10,Test credit card,Juniper Café,-18.65,Eating out
+2026-06-11,Test credit card,Fable Books,-22.62,Other
+2026-06-11,Test current account,Lime Pantry,-28.59,Groceries
+2026-06-12,Test credit card,Copper Cinema,-37.46,Entertainment
+2026-06-13,Test credit card,Harbour Kitchen,-63.53,Eating out
+2026-06-13,Test credit card,Northbank Fuel,-62.50,Fuel
+2026-06-14,Test current account,Alder Hardware,-44.47,Home and garden
+2026-06-15,Test credit card,Oakleaf Market,-83.44,Groceries
+2026-06-15,Test credit card,Juniper Café,-34.41,Eating out
+2026-06-15,Test current account,Regular drawings,3554.23,Partnership
+2026-06-16,Test credit card,Fable Books,-38.38,Other
+2026-06-17,Test current account,Lime Pantry,-44.35,Groceries
+2026-06-17,Test credit card,Copper Cinema,-53.22,Entertainment
+2026-06-18,Test credit card,Harbour Kitchen,-55.29,Eating out
+2026-06-19,Test credit card,Northbank Fuel,-54.26,Fuel
+2026-06-19,Test current account,Alder Hardware,-36.23,Home and garden
+2026-06-20,Test credit card,Oakleaf Market,-75.20,Groceries
+2026-06-21,Test credit card,Juniper Café,-26.17,Eating out
+2026-06-21,Test credit card,Fable Books,-30.14,Other
+2026-06-22,Test current account,Lime Pantry,-36.11,Groceries
+2026-06-23,Test credit card,Copper Cinema,-44.98,Entertainment
+2026-06-23,Test credit card,Harbour Kitchen,-71.05,Eating out
+2026-06-24,Test credit card,Northbank Fuel,-70.02,Fuel
+2026-06-25,Test current account,Alder Hardware,-51.99,Home and garden
+2026-06-25,Test credit card,Oakleaf Market,-90.96,Groceries
+2026-06-25,Test current account,Salary,4510.00,Employment
+2026-06-26,Test credit card,Juniper Café,-17.93,Eating out
+2026-06-27,Test credit card,Fable Books,-21.90,Other
+2026-06-28,Test credit card,Alder Hardware,20.71,Home and garden
+2026-06-28,Test current account,Test card repayment,-738.43,Transfer
+2026-06-28,Test credit card,Test card repayment,738.43,Transfer
+2026-07-01,Test current account,Northbank Fuel,-51.78,Fuel
+2026-07-01,Test credit card,Alder Hardware,-33.75,Home and garden
+2026-07-02,Test credit card,Oakleaf Market,-72.72,Groceries
+2026-07-03,Test credit card,Juniper Café,-23.69,Eating out
+2026-07-03,Test current account,Fable Books,-27.66,Other
+2026-07-04,Test credit card,Lime Pantry,-33.63,Groceries
+2026-07-05,Test credit card,Copper Cinema,-42.50,Entertainment
+2026-07-05,Test credit card,Harbour Kitchen,-68.57,Eating out
+2026-07-06,Test current account,Northbank Fuel,-67.54,Fuel
+2026-07-07,Test credit card,Alder Hardware,-49.51,Home and garden
+2026-07-07,Test credit card,Oakleaf Market,-88.48,Groceries
+2026-07-08,Test credit card,Juniper Café,-39.45,Eating out
+2026-07-09,Test current account,Fable Books,-19.42,Other
+2026-07-09,Test credit card,Lime Pantry,-25.39,Groceries
+2026-07-10,Test credit card,Copper Cinema,-34.26,Entertainment
+2026-07-11,Test credit card,Harbour Kitchen,-60.33,Eating out
+2026-07-11,Test current account,Northbank Fuel,-59.30,Fuel
+2026-07-12,Test credit card,Alder Hardware,-41.27,Home and garden
+2026-07-13,Test credit card,Oakleaf Market,-80.24,Groceries
+2026-07-13,Test credit card,Juniper Café,-31.21,Eating out
+2026-07-14,Test current account,Fable Books,-35.18,Other
+2026-07-15,Test credit card,Lime Pantry,-41.15,Groceries
+2026-07-15,Test credit card,Copper Cinema,-50.02,Entertainment
+2026-07-15,Test current account,Regular drawings,3627.42,Partnership
+2026-07-16,Test credit card,Harbour Kitchen,-76.09,Eating out
+2026-07-17,Test current account,Northbank Fuel,-51.06,Fuel
+2026-07-17,Test credit card,Alder Hardware,-33.03,Home and garden
+2026-07-18,Test credit card,Oakleaf Market,-72.00,Groceries
+2026-07-19,Test credit card,Juniper Café,-22.97,Eating out
+2026-07-19,Test current account,Fable Books,-26.94,Other
+2026-07-20,Test credit card,Lime Pantry,-32.91,Groceries
+2026-07-21,Test credit card,Copper Cinema,-41.78,Entertainment
+2026-07-21,Test credit card,Harbour Kitchen,-67.85,Eating out
+2026-07-22,Test current account,Northbank Fuel,-66.82,Fuel
+2026-07-23,Test credit card,Alder Hardware,-48.79,Home and garden
+2026-07-23,Test credit card,Oakleaf Market,-87.76,Groceries
+2026-07-24,Test credit card,Juniper Café,-38.73,Eating out
+2026-07-25,Test current account,Fable Books,-42.70,Other
+2026-07-25,Test credit card,Lime Pantry,-24.67,Groceries
+2026-07-25,Test current account,Salary,4510.00,Employment
+2026-07-26,Test credit card,Copper Cinema,-33.54,Entertainment
+2026-07-27,Test credit card,Harbour Kitchen,-59.61,Eating out
+2026-07-28,Test credit card,Alder Hardware,22.64,Home and garden
+2026-07-28,Test current account,Test card repayment,-744.22,Transfer
+2026-07-28,Test credit card,Test card repayment,744.22,Transfer
+2026-08-01,Test current account,Juniper Café,-20.49,Eating out
+2026-08-01,Test credit card,Fable Books,-24.46,Other
+2026-08-02,Test credit card,Lime Pantry,-30.43,Groceries
+2026-08-03,Test credit card,Copper Cinema,-39.30,Entertainment
+2026-08-03,Test current account,Harbour Kitchen,-65.37,Eating out
+2026-08-04,Test credit card,Northbank Fuel,-64.34,Fuel
+2026-08-05,Test credit card,Alder Hardware,-46.31,Home and garden
+2026-08-05,Test credit card,Oakleaf Market,-85.28,Groceries
+2026-08-06,Test current account,Juniper Café,-36.25,Eating out
+2026-08-07,Test credit card,Fable Books,-40.22,Other
+2026-08-07,Test credit card,Lime Pantry,-46.19,Groceries
+2026-08-08,Test credit card,Copper Cinema,-31.06,Entertainment
+2026-08-09,Test current account,Harbour Kitchen,-57.13,Eating out
+2026-08-09,Test credit card,Northbank Fuel,-56.10,Fuel
+2026-08-10,Test credit card,Alder Hardware,-38.07,Home and garden
+2026-08-11,Test credit card,Oakleaf Market,-77.04,Groceries
+2026-08-11,Test current account,Juniper Café,-28.01,Eating out
+2026-08-12,Test credit card,Fable Books,-31.98,Other
+2026-08-13,Test credit card,Lime Pantry,-37.95,Groceries
+2026-08-13,Test credit card,Copper Cinema,-46.82,Entertainment
+2026-08-14,Test current account,Harbour Kitchen,-72.89,Eating out
+2026-08-15,Test credit card,Northbank Fuel,-71.86,Fuel
+2026-08-15,Test credit card,Alder Hardware,-53.83,Home and garden
+2026-08-15,Test current account,Regular drawings,3700.61,Partnership
+2026-08-16,Test credit card,Oakleaf Market,-68.80,Groceries
+2026-08-17,Test current account,Juniper Café,-19.77,Eating out
+2026-08-17,Test credit card,Fable Books,-23.74,Other
+2026-08-18,Test credit card,Lime Pantry,-29.71,Groceries
+2026-08-19,Test credit card,Copper Cinema,-38.58,Entertainment
+2026-08-19,Test current account,Harbour Kitchen,-64.65,Eating out
+2026-08-20,Test credit card,Northbank Fuel,-63.62,Fuel
+2026-08-21,Test credit card,Alder Hardware,-45.59,Home and garden
+2026-08-21,Test credit card,Oakleaf Market,-84.56,Groceries
+2026-08-22,Test current account,Juniper Café,-35.53,Eating out
+2026-08-23,Test credit card,Fable Books,-39.50,Other
+2026-08-23,Test credit card,Lime Pantry,-45.47,Groceries
+2026-08-24,Test credit card,Copper Cinema,-30.34,Entertainment
+2026-08-25,Test current account,Harbour Kitchen,-56.41,Eating out
+2026-08-25,Test credit card,Northbank Fuel,-55.38,Fuel
+2026-08-25,Test current account,Salary,4510.00,Employment
+2026-08-26,Test credit card,Alder Hardware,-37.35,Home and garden
+2026-08-27,Test credit card,Oakleaf Market,-76.32,Groceries
+2026-08-28,Test credit card,Alder Hardware,24.57,Home and garden
+2026-08-28,Test current account,Test card repayment,-750.01,Transfer
+2026-08-28,Test credit card,Test card repayment,750.01,Transfer
+2026-09-01,Test current account,Copper Cinema,-36.10,Entertainment
+2026-09-01,Test credit card,Harbour Kitchen,-62.17,Eating out
+2026-09-02,Test credit card,Northbank Fuel,-61.14,Fuel
+2026-09-03,Test credit card,Alder Hardware,-43.11,Home and garden
+2026-09-03,Test current account,Oakleaf Market,-82.08,Groceries
+2026-09-04,Test credit card,Juniper Café,-33.05,Eating out
+2026-09-05,Test credit card,Fable Books,-37.02,Other
+2026-09-05,Test credit card,Lime Pantry,-42.99,Groceries
+2026-09-06,Test current account,Copper Cinema,-51.86,Entertainment
+2026-09-07,Test credit card,Harbour Kitchen,-77.93,Eating out
+2026-09-07,Test credit card,Northbank Fuel,-52.90,Fuel
+2026-09-08,Test credit card,Alder Hardware,-34.87,Home and garden
+2026-09-09,Test current account,Oakleaf Market,-73.84,Groceries
+2026-09-09,Test credit card,Juniper Café,-24.81,Eating out
+2026-09-10,Test credit card,Fable Books,-28.78,Other
+2026-09-11,Test credit card,Lime Pantry,-34.75,Groceries
+2026-09-11,Test current account,Copper Cinema,-43.62,Entertainment
+2026-09-12,Test credit card,Harbour Kitchen,-69.69,Eating out
+2026-09-13,Test credit card,Northbank Fuel,-68.66,Fuel
+2026-09-13,Test credit card,Alder Hardware,-50.63,Home and garden
+2026-09-14,Test current account,Oakleaf Market,-89.60,Groceries
+2026-09-15,Test credit card,Juniper Café,-40.57,Eating out
+2026-09-15,Test credit card,Fable Books,-20.54,Other
+2026-09-15,Test current account,Regular drawings,3063.80,Partnership
+2026-09-16,Test credit card,Lime Pantry,-26.51,Groceries
+2026-09-17,Test current account,Copper Cinema,-35.38,Entertainment
+2026-09-17,Test credit card,Harbour Kitchen,-61.45,Eating out
+2026-09-18,Test credit card,Northbank Fuel,-60.42,Fuel
+2026-09-19,Test credit card,Alder Hardware,-42.39,Home and garden
+2026-09-19,Test current account,Oakleaf Market,-81.36,Groceries
+2026-09-20,Test credit card,Juniper Café,-32.33,Eating out
+2026-09-20,Test current account,Equalisation,1590.00,Partnership
+2026-09-21,Test credit card,Fable Books,-36.30,Other
+2026-09-21,Test credit card,Lime Pantry,-42.27,Groceries
+2026-09-22,Test current account,Copper Cinema,-51.14,Entertainment
+2026-09-23,Test credit card,Harbour Kitchen,-77.21,Eating out
+2026-09-23,Test credit card,Northbank Fuel,-52.18,Fuel
+2026-09-24,Test credit card,Alder Hardware,-34.15,Home and garden
+2026-09-25,Test current account,Oakleaf Market,-73.12,Groceries
+2026-09-25,Test credit card,Juniper Café,-24.09,Eating out
+2026-09-25,Test current account,Salary,4510.00,Employment
+2026-09-26,Test credit card,Fable Books,-28.06,Other
+2026-09-27,Test credit card,Lime Pantry,-34.03,Groceries
+2026-09-28,Test credit card,Alder Hardware,26.50,Home and garden
+2026-09-28,Test current account,Test card repayment,-755.80,Transfer
+2026-09-28,Test credit card,Test card repayment,755.80,Transfer
+2026-10-01,Test current account,Alder Hardware,-39.91,Home and garden
+2026-10-01,Test credit card,Oakleaf Market,-78.88,Groceries
+2026-10-02,Test credit card,Juniper Café,-29.85,Eating out
+2026-10-03,Test credit card,Fable Books,-33.82,Other
+2026-10-03,Test current account,Lime Pantry,-39.79,Groceries
+2026-10-04,Test credit card,Copper Cinema,-48.66,Entertainment
+2026-10-05,Test credit card,Harbour Kitchen,-74.73,Eating out
+2026-10-05,Test credit card,Northbank Fuel,-73.70,Fuel
+2026-10-06,Test current account,Alder Hardware,-31.67,Home and garden
+2026-10-07,Test credit card,Oakleaf Market,-70.64,Groceries
+2026-10-07,Test credit card,Juniper Café,-21.61,Eating out
+2026-10-08,Test credit card,Fable Books,-25.58,Other
+2026-10-09,Test current account,Lime Pantry,-31.55,Groceries
+2026-10-09,Test credit card,Copper Cinema,-40.42,Entertainment
+2026-10-10,Test credit card,Harbour Kitchen,-66.49,Eating out
+2026-10-11,Test credit card,Northbank Fuel,-65.46,Fuel
+2026-10-11,Test current account,Alder Hardware,-47.43,Home and garden
+2026-10-12,Test credit card,Oakleaf Market,-86.40,Groceries
+2026-10-13,Test credit card,Juniper Café,-37.37,Eating out
+2026-10-13,Test credit card,Fable Books,-41.34,Other
+2026-10-14,Test current account,Lime Pantry,-23.31,Groceries
+2026-10-15,Test credit card,Copper Cinema,-32.18,Entertainment
+2026-10-15,Test credit card,Harbour Kitchen,-58.25,Eating out
+2026-10-15,Test current account,Regular drawings,3136.99,Partnership
+2026-10-16,Test credit card,Northbank Fuel,-57.22,Fuel
+2026-10-17,Test current account,Alder Hardware,-39.19,Home and garden
+2026-10-17,Test credit card,Oakleaf Market,-78.16,Groceries
+2026-10-18,Test credit card,Juniper Café,-29.13,Eating out
+2026-10-19,Test credit card,Fable Books,-33.10,Other
+2026-10-19,Test current account,Lime Pantry,-39.07,Groceries
+2026-10-20,Test credit card,Copper Cinema,-47.94,Entertainment
+2026-10-21,Test credit card,Harbour Kitchen,-74.01,Eating out
+2026-10-21,Test credit card,Northbank Fuel,-72.98,Fuel
+2026-10-22,Test current account,Alder Hardware,-54.95,Home and garden
+2026-10-23,Test credit card,Oakleaf Market,-69.92,Groceries
+2026-10-23,Test credit card,Juniper Café,-20.89,Eating out
+2026-10-24,Test credit card,Fable Books,-24.86,Other
+2026-10-25,Test current account,Lime Pantry,-30.83,Groceries
+2026-10-25,Test credit card,Copper Cinema,-39.70,Entertainment
+2026-10-25,Test current account,Salary,4510.00,Employment
+2026-10-26,Test credit card,Harbour Kitchen,-65.77,Eating out
+2026-10-27,Test credit card,Northbank Fuel,-64.74,Fuel
+2026-10-28,Test credit card,Alder Hardware,28.43,Home and garden
+2026-10-28,Test current account,Test card repayment,-761.59,Transfer
+2026-10-28,Test credit card,Test card repayment,761.59,Transfer
+2026-11-01,Test current account,Fable Books,-30.62,Other
+2026-11-01,Test credit card,Lime Pantry,-36.59,Groceries
+2026-11-02,Test credit card,Copper Cinema,-45.46,Entertainment
+2026-11-03,Test credit card,Harbour Kitchen,-71.53,Eating out
+2026-11-03,Test current account,Northbank Fuel,-70.50,Fuel
+2026-11-04,Test credit card,Alder Hardware,-52.47,Home and garden
+2026-11-05,Test credit card,Oakleaf Market,-91.44,Groceries
+2026-11-05,Test credit card,Juniper Café,-18.41,Eating out
+2026-11-06,Test current account,Fable Books,-22.38,Other
+2026-11-07,Test credit card,Lime Pantry,-28.35,Groceries
+2026-11-07,Test credit card,Copper Cinema,-37.22,Entertainment
+2026-11-08,Test credit card,Harbour Kitchen,-63.29,Eating out
+2026-11-09,Test current account,Northbank Fuel,-62.26,Fuel
+2026-11-09,Test credit card,Alder Hardware,-44.23,Home and garden
+2026-11-10,Test credit card,Oakleaf Market,-83.20,Groceries
+2026-11-11,Test credit card,Juniper Café,-34.17,Eating out
+2026-11-11,Test current account,Fable Books,-38.14,Other
+2026-11-12,Test credit card,Lime Pantry,-44.11,Groceries
+2026-11-13,Test credit card,Copper Cinema,-52.98,Entertainment
+2026-11-13,Test credit card,Harbour Kitchen,-55.05,Eating out
+2026-11-14,Test current account,Northbank Fuel,-54.02,Fuel
+2026-11-15,Test credit card,Alder Hardware,-35.99,Home and garden
+2026-11-15,Test credit card,Oakleaf Market,-74.96,Groceries
+2026-11-15,Test current account,Regular drawings,3210.18,Partnership
+2026-11-16,Test credit card,Juniper Café,-25.93,Eating out
+2026-11-17,Test current account,Fable Books,-29.90,Other
+2026-11-17,Test credit card,Lime Pantry,-35.87,Groceries
+2026-11-18,Test credit card,Copper Cinema,-44.74,Entertainment
+2026-11-19,Test credit card,Harbour Kitchen,-70.81,Eating out
+2026-11-19,Test current account,Northbank Fuel,-69.78,Fuel
+2026-11-20,Test credit card,Alder Hardware,-51.75,Home and garden
+2026-11-21,Test credit card,Oakleaf Market,-90.72,Groceries
+2026-11-21,Test credit card,Juniper Café,-17.69,Eating out
+2026-11-22,Test current account,Fable Books,-21.66,Other
+2026-11-23,Test credit card,Lime Pantry,-27.63,Groceries
+2026-11-23,Test credit card,Copper Cinema,-36.50,Entertainment
+2026-11-24,Test credit card,Harbour Kitchen,-62.57,Eating out
+2026-11-25,Test current account,Northbank Fuel,-61.54,Fuel
+2026-11-25,Test credit card,Alder Hardware,-43.51,Home and garden
+2026-11-25,Test current account,Salary,4510.00,Employment
+2026-11-26,Test credit card,Oakleaf Market,-82.48,Groceries
+2026-11-27,Test credit card,Juniper Café,-33.45,Eating out
+2026-11-27,Test current account,Bonus,1681.00,Employment
+2026-11-28,Test credit card,Alder Hardware,30.36,Home and garden
+2026-11-28,Test current account,Test card repayment,-767.38,Transfer
+2026-11-28,Test credit card,Test card repayment,767.38,Transfer
+2026-12-01,Test current account,Harbour Kitchen,-68.33,Eating out
+2026-12-01,Test credit card,Northbank Fuel,-67.30,Fuel
+2026-12-02,Test credit card,Alder Hardware,-49.27,Home and garden
+2026-12-03,Test credit card,Oakleaf Market,-88.24,Groceries
+2026-12-03,Test current account,Juniper Café,-39.21,Eating out
+2026-12-04,Test credit card,Fable Books,-19.18,Other
+2026-12-05,Test credit card,Lime Pantry,-25.15,Groceries
+2026-12-05,Test credit card,Copper Cinema,-34.02,Entertainment
+2026-12-06,Test current account,Harbour Kitchen,-60.09,Eating out
+2026-12-07,Test credit card,Northbank Fuel,-59.06,Fuel
+2026-12-07,Test credit card,Alder Hardware,-41.03,Home and garden
+2026-12-08,Test credit card,Oakleaf Market,-80.00,Groceries
+2026-12-09,Test current account,Juniper Café,-30.97,Eating out
+2026-12-09,Test credit card,Fable Books,-34.94,Other
+2026-12-10,Test credit card,Lime Pantry,-40.91,Groceries
+2026-12-11,Test credit card,Copper Cinema,-49.78,Entertainment
+2026-12-11,Test current account,Harbour Kitchen,-75.85,Eating out
+2026-12-12,Test credit card,Northbank Fuel,-74.82,Fuel
+2026-12-13,Test credit card,Alder Hardware,-32.79,Home and garden
+2026-12-13,Test credit card,Oakleaf Market,-71.76,Groceries
+2026-12-14,Test current account,Juniper Café,-22.73,Eating out
+2026-12-15,Test credit card,Fable Books,-26.70,Other
+2026-12-15,Test credit card,Lime Pantry,-32.67,Groceries
+2026-12-15,Test current account,Regular drawings,3283.37,Partnership
+2026-12-16,Test credit card,Copper Cinema,-41.54,Entertainment
+2026-12-17,Test current account,Harbour Kitchen,-67.61,Eating out
+2026-12-17,Test credit card,Northbank Fuel,-66.58,Fuel
+2026-12-18,Test credit card,Alder Hardware,-48.55,Home and garden
+2026-12-19,Test credit card,Oakleaf Market,-87.52,Groceries
+2026-12-19,Test current account,Juniper Café,-38.49,Eating out
+2026-12-20,Test credit card,Fable Books,-42.46,Other
+2026-12-21,Test credit card,Lime Pantry,-24.43,Groceries
+2026-12-21,Test credit card,Copper Cinema,-33.30,Entertainment
+2026-12-22,Test current account,Harbour Kitchen,-59.37,Eating out
+2026-12-23,Test credit card,Northbank Fuel,-58.34,Fuel
+2026-12-23,Test credit card,Alder Hardware,-40.31,Home and garden
+2026-12-24,Test credit card,Oakleaf Market,-79.28,Groceries
+2026-12-25,Test current account,Juniper Café,-30.25,Eating out
+2026-12-25,Test credit card,Fable Books,-34.22,Other
+2026-12-25,Test current account,Salary,4510.00,Employment
+2026-12-26,Test credit card,Lime Pantry,-40.19,Groceries
+2026-12-27,Test credit card,Copper Cinema,-49.06,Entertainment
+2026-12-28,Test credit card,Alder Hardware,32.29,Home and garden
+2026-12-28,Test current account,Test card repayment,-643.17,Transfer
+2026-12-28,Test credit card,Test card repayment,643.17,Transfer
