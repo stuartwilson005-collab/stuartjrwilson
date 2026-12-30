@@ -1,5 +1,5 @@
 import {FinanceWorkbookWriter, forwardWorkbookEdit} from "./workbook-writer.mjs";
-import {readTestWorkbook} from "./sheets-reader.js";
+import {readWorkbook} from "./sheets-reader.js";
 import {editorScript} from "./shared-editor.mjs";
 
 export {FinanceWorkbookWriter};
@@ -8,8 +8,7 @@ function editorPage(table) {
   return `<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Shared ${table}</title><style>body{font:15px system-ui;max-width:900px;margin:24px auto;padding:0 16px;color:#203349}form{display:flex;flex-wrap:wrap;align-items:center;gap:8px;padding:8px 0;border-bottom:1px solid #dde4ea}input,button{font:inherit;padding:6px}input{width:8em}nav{display:flex;gap:12px}</style><body data-table="${table}"><nav><a href="/">Dashboard</a><a href="/shared/income">Income</a><a href="/shared/commitments">Commitments</a></nav><h1>Shared ${table.toLowerCase()}</h1><main id="records"></main><script>${editorScript}</script></body></html>`;
 }
 
-const HOST = "finance-test.stuartjrwilson.com";
-const DASHBOARD = "https://raw.githubusercontent.com/stuartwilson005-collab/stuartjrwilson/0dbc162a0e76eedcdf4adcc5e85c6168618069cd/finance/index.html";
+const HOST = "finance.stuartjrwilson.com";
 
 function decodeBase64Url(value) {
   const base64 = value.replace(/-/g, "+").replace(/_/g, "/");
@@ -103,6 +102,34 @@ const HEADERS = {
   "Content-Security-Policy": "default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src 'self' data:; connect-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'none'"
 };
 
+function productionOverview(income, commitments) {
+  const effectiveDate = new Intl.DateTimeFormat("sv-SE", {timeZone:"Europe/London"}).format(new Date());
+  const latest = (source, type) => {
+    const rows = income.filter(row => row[2] === source && row[3] === type && row[1] <= effectiveDate)
+      .sort((a,b) => b[1].localeCompare(a[1]));
+    if (!rows.length) return null;
+    if (rows[0][1] === rows[1]?.[1] || !Number.isSafeInteger(rows[0][4])) throw new Error("Invalid recurring income");
+    return rows[0][4];
+  };
+  const salary = latest("Employment","Salary");
+  const drawings = latest("Partnership","Regular drawings");
+  const total = salary === null || drawings === null ? null : salary + drawings;
+  const divisor = {Monthly:1,Termly:4,Annual:12};
+  const outgoing = Math.round(commitments.reduce((sum,row) => sum + row[3]/divisor[row[4]],0));
+  const currency = new Intl.NumberFormat("en-GB",{style:"currency",currency:"GBP"});
+  const money = p => p === null ? "Pending" : currency.format(p / 100);
+  const escape = s => s.replaceAll("&","&amp;").replaceAll("<","&lt;").replaceAll(">","&gt;");
+  const items = commitments.map(row => '<tr><th scope="row">' + escape(row[2]) + '</th><td>' + money(row[3]/divisor[row[4]]) + '</td></tr>').join("");
+  return '<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">' +
+    '<title>Household Finance</title><style>body{font:16px system-ui;color:#203349;background:#f6f8fb;max-width:900px;margin:32px auto;padding:0 18px}a{color:#174e7e}nav{display:flex;gap:18px;flex-wrap:wrap}section{background:white;border:1px solid #dae3ee;border-radius:12px;padding:18px;margin:16px 0}dt,dd{padding:4px}dd{font-weight:600;margin:0}dl{display:grid;grid-template-columns:1fr auto}table{border-collapse:collapse;width:100%}th,td{text-align:left;padding:8px 4px;border-bottom:1px solid #dde4ea}td{text-align:right}</style>' +
+    '<nav><a href="/shared/income">Edit income</a><a href="/shared/commitments">Edit commitments</a></nav><main><h1>Household Finance</h1>' +
+    '<section><h2>Monthly overview</h2><dl><dt>Employment take-home</dt><dd>' + money(salary) +
+    '</dd><dt>Partnership drawings after tax provision</dt><dd>' + money(drawings) +
+    '</dd><dt>Household income</dt><dd>' + money(total) + '</dd><dt>Monthly commitments</dt><dd>' + money(outgoing) +
+    '</dd><dt>Surplus after recorded commitments</dt><dd>' + money(total === null ? null : total - outgoing) + '</dd></dl></section>' +
+    '<section><h2>Commitments</h2><table><thead><tr><th scope="col">Payment</th><td>Monthly provision</td></tr></thead><tbody>' + items + '</tbody></table></section></main></html>';
+}
+
 export default {
   async fetch(request, env) {
     let claims;
@@ -148,10 +175,10 @@ export default {
     if (url.pathname === "/api/test-workbook") {
       const headers = {...HEADERS, "Content-Type":"application/json; charset=UTF-8"};
       try {
-        const result = await readTestWorkbook(env);
+        const result = await readWorkbook(env);
         return new Response(request.method === "HEAD" ? null : JSON.stringify(result), {headers});
       } catch {
-        return new Response(request.method === "HEAD" ? null : JSON.stringify({error:"Test workbook unavailable"}), {status:502,headers});
+        return new Response(request.method === "HEAD" ? null : JSON.stringify({error:"Production workbook unavailable"}), {status:502,headers});
       }
     }
 
@@ -170,18 +197,7 @@ export default {
 
     // Stage 3: Retrieve the fictional dashboard.
     try {
-      const demo = await fetch(DASHBOARD, {
-        redirect: "manual",
-        cf: { cacheTtl: 0 }
-      });
-
-      console.log("Dashboard retrieval status:", demo.status);
-
-      if (!demo.ok) {
-        throw new Error(`GitHub returned HTTP ${demo.status}`);
-      }
-
-      const {commitments} = await readTestWorkbook(env);
+      const {commitments, income} = await readWorkbook(env);
       const ids = new Set(commitments.map(row => row[0]));
       if (ids.size !== commitments.length ||
           commitments.some(row => row.length !== 6 || typeof row[0] !== "string" ||
@@ -192,18 +208,7 @@ export default {
           commitments.filter(row => row[1] === "Mortgage").length !== 1) {
         throw new Error("Invalid shared commitments");
       }
-      const data = JSON.stringify(commitments).replaceAll("<", "\\u003c");
-      const source = await demo.text();
-      if (!source.includes("</main><script>")) {
-        throw new Error("Unexpected dashboard structure");
-      }
-      const html = source.replace("</main><script>", () =>
-        '</main><script id="shared-commitments" type="application/json">' + data + '</script><script>'
-      ).replace("<main>", '<main><p><a href="/shared/income">Shared income</a> · <a href="/shared/commitments">Shared commitments</a></p>');
-
-      if (!html.toLowerCase().includes("<!doctype html>")) {
-        throw new Error("Unexpected dashboard content");
-      }
+      const html = productionOverview(income, commitments);
 
       console.log("Dashboard loaded successfully");
 
