@@ -1,3 +1,4 @@
+import {planningHtml} from "./planning-dashboard.mjs";
 import {FinanceWorkbookWriter, forwardWorkbookEdit} from "./workbook-writer.mjs";
 import {readWorkbook} from "./sheets-reader.js";
 import {editorScript} from "./shared-editor.mjs";
@@ -115,7 +116,7 @@ function budgetChart(title, entries, money, description = "") {
     '<ul class="chart-bars">' + bars + '</ul></section>';
 }
 
-function productionOverview(income, commitments) {
+function recurringIncome(income) {
   const today = new Intl.DateTimeFormat("sv-SE", {timeZone:"Europe/London"}).format(new Date());
   const effectiveDate = today < "2027-01-01" ? "2027-01-01" : today;
   const latest = (source, type) => {
@@ -127,6 +128,21 @@ function productionOverview(income, commitments) {
   };
   const salary = latest("Employment","Salary");
   const drawings = latest("Partnership","Regular drawings");
+  return {salary, drawings};
+}
+
+function renderPlanning(income, commitments) {
+  const {salary, drawings} = recurringIncome(income);
+  const json = value => JSON.stringify(value).replaceAll("<", "\\u003c");
+  const tags = '<script id="shared-income" type="application/json">' +
+    json({salary: salary === null ? null : salary / 100, partner: drawings === null ? null : drawings / 100}) +
+    '</script><script id="shared-commitments" type="application/json">' +
+    json(commitments) + '</script>';
+  return planningHtml.replace('<script>\nconst money=', () => tags + '<script>\nconst money=');
+}
+
+function productionOverview(income, commitments) {
+  const {salary, drawings} = recurringIncome(income);
   const total = salary === null || drawings === null ? null : salary + drawings;
   const divisor = {Monthly:1,Termly:4,Annual:12};
   const outgoing = Math.round(commitments.reduce((sum,row) => sum + row[3]/divisor[row[4]],0));
@@ -150,7 +166,7 @@ function productionOverview(income, commitments) {
   const items = commitments.map(row => '<tr><th scope="row">' + escape(row[2]) + '</th><td>' + money(row[3]/divisor[row[4]]) + '</td></tr>').join("");
   return '<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">' +
     '<title>Household Finance</title><style>body{font:16px system-ui;color:#203349;background:#f6f8fb;max-width:900px;margin:32px auto;padding:0 18px}a{color:#174e7e}nav{display:flex;gap:18px;flex-wrap:wrap}section{background:white;border:1px solid #dae3ee;border-radius:12px;padding:18px;margin:16px 0}dt,dd{padding:4px}dd{font-weight:600;margin:0}dl{display:grid;grid-template-columns:1fr auto}table{border-collapse:collapse;width:100%}th,td{text-align:left;padding:8px 4px;border-bottom:1px solid #dde4ea}td{text-align:right}.chart-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:16px}.chart-grid section{margin:0}.chart-bars{list-style:none;margin:16px 0 0;padding:0;display:grid;gap:13px}.chart-label{display:flex;justify-content:space-between;gap:10px;margin-bottom:4px}.chart-track{height:10px;background:#e6edf5;border-radius:6px;overflow:hidden}.chart-bar{height:100%;background:#27678d;border-radius:6px}.chart-bar.deficit{background:#a33b34}.chart-note{color:#475b6c;line-height:1.4}</style>' +
-    '<nav><a href="/shared/income">Edit income</a><a href="/shared/commitments">Edit commitments</a></nav><main><h1>Household Finance</h1>' +
+    '<nav><a href="/planning">Full dashboard</a><a href="/shared/income">Edit income</a><a href="/shared/commitments">Edit commitments</a></nav><main><h1>Household Finance</h1>' +
     '<section><h2>Monthly overview</h2><dl><dt>Employment take-home</dt><dd>' + money(salary) +
     '</dd><dt>Partnership drawings after tax provision</dt><dd>' + money(drawings) +
     '</dd><dt>Household income</dt><dd>' + money(total) + '</dd><dt>Monthly commitments</dt><dd>' + money(outgoing) +
@@ -217,14 +233,14 @@ export default {
       return new Response(request.method === "HEAD" ? null : editorPage(table), {headers});
     }
 
-    if (url.pathname !== "/") {
+    if (url.pathname !== "/" && url.pathname !== "/planning") {
       return new Response("Not found", {
         status: 404,
         headers: HEADERS
       });
     }
 
-    // Stage 3: Retrieve the fictional dashboard.
+    // Stage 3: Load the shared production workbook.
     try {
       const {commitments, income} = await readWorkbook(env);
       const ids = new Set(commitments.map(row => row[0]));
@@ -237,7 +253,7 @@ export default {
           commitments.filter(row => row[1] === "Mortgage").length !== 1) {
         throw new Error("Invalid shared commitments");
       }
-      const html = productionOverview(income, commitments);
+      const html = url.pathname === "/planning" ? renderPlanning(income, commitments) : productionOverview(income, commitments);
 
       console.log("Dashboard loaded successfully");
 
