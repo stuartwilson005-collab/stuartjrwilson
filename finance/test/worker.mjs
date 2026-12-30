@@ -103,7 +103,8 @@ const HEADERS = {
 };
 
 function productionOverview(income, commitments) {
-  const effectiveDate = new Intl.DateTimeFormat("sv-SE", {timeZone:"Europe/London"}).format(new Date());
+  const today = new Intl.DateTimeFormat("sv-SE", {timeZone:"Europe/London"}).format(new Date());
+  const effectiveDate = today < "2027-01-01" ? "2027-01-01" : today;
   const latest = (source, type) => {
     const rows = income.filter(row => row[2] === source && row[3] === type && row[1] <= effectiveDate)
       .sort((a,b) => b[1].localeCompare(a[1]));
