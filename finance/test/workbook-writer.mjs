@@ -13,7 +13,7 @@ export class FinanceWorkbookWriter {
 
   async google(path, options = {}) {
     const token = await sheetsToken(this.env.GOOGLE_SHEETS_SERVICE_ACCOUNT, scope);
-    const id = encodeURIComponent(this.env.TEST_WORKBOOK_ID);
+    const id = encodeURIComponent(this.env.PRODUCTION_WORKBOOK_ID);
     const result = await fetch(`https://sheets.googleapis.com/v4/spreadsheets/${id}${path}`, {
       ...options, redirect:"manual",
       headers:{Authorization:"Bearer "+token,"Content-Type":"application/json"}
@@ -88,7 +88,7 @@ export async function forwardWorkbookEdit(request, env, claims) {
   try { edit = validateEdit(JSON.parse(text+decoder.decode())); }
   catch { return response(400,{error:"Invalid JSON"}); }
   if (!edit) return response(400,{error:"Invalid edit"});
-  const writer = env.FINANCE_WRITER.getByName("test-workbook");
+  const writer = env.FINANCE_WRITER.getByName("production-workbook");
   return writer.fetch("https://finance-writer.internal/edit",{
     method:"POST",
     body:JSON.stringify({actor:claims.email,edit})
