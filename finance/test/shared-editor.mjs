@@ -16,7 +16,11 @@ export async function mountSharedAmounts(container, table) {
     if (!response.ok) throw new Error("Unable to load shared records");
     const workbook = await response.json();
     message.textContent = "";
-    for (const row of workbook[definition.key]) {
+    const rows = workbook[definition.key];
+    if (table === "Commitments" && !rows.some(row=>row[1]==="Savings" && row[2]==="Children's savings")) {
+      rows.unshift(["COM-CHILDREN","Savings","Children's savings",0,"Monthly",0]);
+    }
+    for (const row of rows) {
       const form = document.createElement("form");
       const label = document.createElement("label");
       const amount = document.createElement("input");
@@ -28,7 +32,8 @@ export async function mountSharedAmounts(container, table) {
       amount.required = true;
       amount.value = (row[definition.amountColumn] / 100).toFixed(2);
       label.append(definition.label(row)+" (£) ",amount);
-      save.textContent = "Save";
+      save.textContent = row[5] === 0 ? "Add children’s savings" : "Save";
+      if (table === "Commitments" && row[1] === "Savings" && row[2] === "Children's savings" && !document.getElementById("children-savings")) form.id = "children-savings";
       form.append(label,save,status);
       let revision = row[5];
       let pending;
@@ -83,6 +88,7 @@ export async function mountSharedAmounts(container, table) {
       });
       container.append(form);
     }
+    if (location.hash === "#children-savings") document.getElementById("children-savings")?.scrollIntoView();
   } catch {
     message.textContent = "Could not load shared records. Refresh to try again.";
   }
@@ -107,7 +113,11 @@ async function mountSharedAmounts(container, table) {
     if (!response.ok) throw new Error("Unable to load shared records");
     const workbook = await response.json();
     message.textContent = "";
-    for (const row of workbook[definition.key]) {
+    const rows = workbook[definition.key];
+    if (table === "Commitments" && !rows.some(row=>row[1]==="Savings" && row[2]==="Children's savings")) {
+      rows.unshift(["COM-CHILDREN","Savings","Children's savings",0,"Monthly",0]);
+    }
+    for (const row of rows) {
       const form = document.createElement("form");
       const label = document.createElement("label");
       const amount = document.createElement("input");
@@ -119,7 +129,8 @@ async function mountSharedAmounts(container, table) {
       amount.required = true;
       amount.value = (row[definition.amountColumn] / 100).toFixed(2);
       label.append(definition.label(row)+" (£) ",amount);
-      save.textContent = "Save";
+      save.textContent = row[5] === 0 ? "Add children’s savings" : "Save";
+      if (table === "Commitments" && row[1] === "Savings" && row[2] === "Children's savings" && !document.getElementById("children-savings")) form.id = "children-savings";
       form.append(label,save,status);
       let revision = row[5];
       let pending;
@@ -174,6 +185,7 @@ async function mountSharedAmounts(container, table) {
       });
       container.append(form);
     }
+    if (location.hash === "#children-savings") document.getElementById("children-savings")?.scrollIntoView();
   } catch {
     message.textContent = "Could not load shared records. Refresh to try again.";
   }
