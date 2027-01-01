@@ -1,14 +1,14 @@
 // All mutations to a workbook must pass through the same Durable Object.
 const tables = new Map([
   ["Income", { id: /^INC-[1-9][0-9]*$/, amountColumn: 4 }],
-  ["Commitments", { id: /^COM-[1-9][0-9]*$/, amountColumn: 3 }]
+  ["Commitments", { id: /^COM-(?:[1-9][0-9]*|CHILDREN)$/, amountColumn: 3 }]
 ]);
 
 export function validateEdit(input) {
   const table = tables.get(input?.table);
   if (!table || typeof input.recordId !== "string" || !table.id.test(input.recordId) ||
       typeof input.requestId !== "string" || !/^[0-9a-f]{8}-[0-9a-f]{4}-4[0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$/i.test(input.requestId) ||
-      !Number.isSafeInteger(input.expectedRevision) || input.expectedRevision < 1 || input.expectedRevision >= Number.MAX_SAFE_INTEGER ||
+      !Number.isSafeInteger(input.expectedRevision) || input.expectedRevision < 0 || (input.expectedRevision === 0 && (input.table !== "Commitments" || input.recordId !== "COM-CHILDREN")) || input.expectedRevision >= Number.MAX_SAFE_INTEGER ||
       !Number.isSafeInteger(input.amountPence) || input.amountPence < 0 || input.amountPence > 100_000_000) {
     return null;
   }
@@ -24,6 +24,16 @@ export function planEdit({records, audit}, edit, actor, timestamp) {
     return same ? {status:200,revision:prior[5],replayed:true} : {status:409,error:"Request ID already used"};
   }
   const matches = records.map((row,index)=>({row,index})).filter(({row})=>row[0]===edit.recordId);
+  if (edit.expectedRevision === 0) {
+    if (matches.length || records.some(row => row[1] === "Savings" && row[2] === "Children's savings")) {
+      return {status:409,error:"Children's savings already exists. Refresh to edit it."};
+    }
+    return {
+      status:200, revision:1, create:true,
+      updated:[edit.recordId,"Savings","Children's savings",edit.amountPence,"Monthly",1],
+      auditRow:[edit.requestId,timestamp,actor,edit.table,edit.recordId,1,"create","amountPence",0,edit.amountPence]
+    };
+  }
   if (matches.length === 0) return {status:404,error:"Record not found"};
   if (matches.length !== 1) return {status:409,error:"Duplicate record ID in workbook"};
   const [{row,index}] = matches;
@@ -50,7 +60,11 @@ function cell(value) {
 // Both operations are submitted in the same spreadsheets.batchUpdate call.
 export function sheetsBatch(plan, recordSheetId, auditSheetId) {
   return {requests:[
-    {updateCells:{
+    plan.create ? {appendCells:{
+      sheetId:recordSheetId,
+      rows:[{values:[{},...plan.updated.map(cell)]}],
+      fields:"userEnteredValue"
+    }} : {updateCells:{
       start:{sheetId:recordSheetId,rowIndex:plan.rowIndex,columnIndex:1},
       rows:[{values:plan.updated.map(cell)}],
       fields:"userEnteredValue"
