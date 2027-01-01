@@ -34,12 +34,13 @@ export async function sheetsToken(secret, scope = GOOGLE_SCOPE) {
   return accessToken;
 }
 
-export async function readWorkbook(env) {
+export async function readWorkbook(env, includeMortgage = false) {
   const id = env.PRODUCTION_WORKBOOK_ID;
   const url = new URL("https://sheets.googleapis.com/v4/spreadsheets/"+encodeURIComponent(id)+"/values:batchGet");
   url.searchParams.append("ranges", "Income!B6:G");
   url.searchParams.append("ranges", "Commitments!B6:G");
   url.searchParams.append("ranges", "Transactions!B6:G");
+  if (includeMortgage) url.searchParams.append("ranges", "Mortgage!A2:E2");
   url.searchParams.set("valueRenderOption", "UNFORMATTED_VALUE");
   const response = await fetch(url.toString(), {
     redirect:"manual",
@@ -47,7 +48,7 @@ export async function readWorkbook(env) {
   });
   if (!response.ok) throw new Error("Google Sheets read failed");
   const {valueRanges} = await response.json();
-  if (!Array.isArray(valueRanges) || valueRanges.length !== 3) throw new Error("Unexpected workbook ranges");
-  const [income,commitments,transactions] = valueRanges.map(range => range.values ?? []);
-  return {income,commitments,transactionCount:transactions.length};
+  if (!Array.isArray(valueRanges) || valueRanges.length !== (includeMortgage ? 4 : 3)) throw new Error("Unexpected workbook ranges");
+  const [income,commitments,transactions,mortgage] = valueRanges.map(range => range.values ?? []);
+  return {income,commitments,transactionCount:transactions.length,mortgage:mortgage?.[0]??null};
 }
