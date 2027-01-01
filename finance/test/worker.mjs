@@ -131,13 +131,13 @@ function recurringIncome(income) {
   return {salary, drawings};
 }
 
-function renderPlanning(income, commitments) {
+function renderPlanning(income, commitments, mortgage) {
   const {salary, drawings} = recurringIncome(income);
   const json = value => JSON.stringify(value).replaceAll("<", "\\u003c");
   const tags = '<script id="shared-income" type="application/json">' +
     json({salary: salary === null ? null : salary / 100, partner: drawings === null ? null : drawings / 100}) +
     '</script><script id="shared-commitments" type="application/json">' +
-    json(commitments) + '</script>';
+    json(commitments) + '</script><script id="shared-mortgage" type="application/json">' + json(mortgage) + '</script>';
   return planningHtml.replace('<script>\nconst money=', () => tags + '<script>\nconst money=');
 }
 
@@ -242,7 +242,7 @@ export default {
 
     // Stage 3: Load the shared production workbook.
     try {
-      const {commitments, income} = await readWorkbook(env);
+      const {commitments, income, mortgage} = await readWorkbook(env, url.pathname === "/planning");
       const ids = new Set(commitments.map(row => row[0]));
       if (ids.size !== commitments.length ||
           commitments.some(row => row.length !== 6 || typeof row[0] !== "string" ||
@@ -253,7 +253,7 @@ export default {
           commitments.filter(row => row[1] === "Mortgage").length !== 1) {
         throw new Error("Invalid shared commitments");
       }
-      const html = url.pathname === "/planning" ? renderPlanning(income, commitments) : productionOverview(income, commitments);
+      const html = url.pathname === "/planning" ? renderPlanning(income, commitments, mortgage) : productionOverview(income, commitments);
 
       console.log("Dashboard loaded successfully");
 
